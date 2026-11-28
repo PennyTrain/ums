@@ -10,10 +10,11 @@ public class Main {
         // Load the JSON and receive the list returned by loadUsers().
         ArrayList<User> users = ImportJson.loadUsers();
         ArrayList<Course> courses = ImportJson.loadCourses();
+        ArrayList<Module> modules = ImportJson.loadModules();
         // Create and display the interface on Swing's UI thread.
         SwingUtilities.invokeLater(() -> {
             // Pass the imported list into the window.
-            MainFrame frame = new MainFrame(users, courses);
+            MainFrame frame = new MainFrame(users, courses, modules);
             frame.setVisible(true);
         });
     }
