@@ -1,5 +1,6 @@
 package main.java.university;
 
+import com.google.gson.annotations.SerializedName;
 import main.java.university.Globals.Role;
 import main.java.university.Globals.ActiveStatus;
 
@@ -7,15 +8,19 @@ public class Student extends User {
 
     private String type, gender;
 
+    @SerializedName("course_code")
+    private String courseCode;
+
     public Student(int id, String firstName, String lastName,
                    String email, String department,
-                   String type, String gender, ActiveStatus active) {
+                   String type, String gender, String courseCode, ActiveStatus active) {
 
         super(id, firstName, lastName, email, department,
                 Role.STUDENT, active);
 
         this.type = type;
         this.gender = gender;
+        this.courseCode = courseCode;
     }
 
     public String getType() {
@@ -26,6 +31,7 @@ public class Student extends User {
         return gender;
     }
 
+    public String getCourseCode() { return courseCode; }
     @Override
     public String toString() {
         return super.toString()
