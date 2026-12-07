@@ -1,4 +1,4 @@
-package main.java.university;
+package main.java.university.ui;
 
 import javax.swing.*;
 import java.awt.*;
@@ -8,7 +8,13 @@ import java.util.HashSet;
 //https://docs.oracle.com/javase/8/docs/api/java/awt/event/MouseAdapter.html
 import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
-import main.java.university.Globals.Role;
+
+import main.java.university.service.AuthenticationService;
+import main.java.university.model.Globals.Role;
+import main.java.university.model.Course;
+import main.java.university.model.Module;
+import main.java.university.model.Student;
+import main.java.university.model.User;
 
 public class MainFrame extends JFrame {
 
@@ -18,11 +24,11 @@ public class MainFrame extends JFrame {
     private JButton logoutButton;
     private ArrayList<User> users;
     private ArrayList<Course> courses;
-    private ArrayList<Module> modules;
+    private ArrayList<main.java.university.model.Module> modules;
     private AuthenticationService authenticationService;
     private User currentUser;
 
-    public MainFrame(ArrayList<User> users, ArrayList<Course> courses, ArrayList<Module> modules) {
+    public MainFrame(ArrayList<User> users, ArrayList<Course> courses, ArrayList<main.java.university.model.Module> modules) {
         this.users = users;
         this.courses = courses;
         this.modules = modules;
@@ -174,14 +180,14 @@ public class MainFrame extends JFrame {
         contentPanel.setLayout(new GridLayout(0, 1, 10, 10));
         HashSet<String> displayedNames = new HashSet<>();
         // Sort a copy so the imported list keeps its original order.
-        ArrayList<Module> sortedModules = new ArrayList<>(modules);
+        ArrayList<main.java.university.model.Module> sortedModules = new ArrayList<>(modules);
         sortedModules.sort(
                 Comparator.comparing(
-                        Module::getName,
+                        main.java.university.model.Module::getName,
                         String.CASE_INSENSITIVE_ORDER
                 )
         );
-        for (Module module : sortedModules) {
+        for (main.java.university.model.Module module : sortedModules) {
             String name = module.getName();
             // Display the first record for each exact module name.
             if (displayedNames.contains(name)) {
@@ -241,8 +247,8 @@ public class MainFrame extends JFrame {
         contentPanel.removeAll();
         contentPanel.setLayout(new GridLayout(0,1,10,10));
         ArrayList<String> courseModuleCodes = course.getModuleCodes();
-        ArrayList<Module> sortedModules = new ArrayList<>(modules);
-        sortedModules.sort(Comparator.comparing(Module::getName, String.CASE_INSENSITIVE_ORDER));
+        ArrayList<main.java.university.model.Module> sortedModules = new ArrayList<>(modules);
+        sortedModules.sort(Comparator.comparing(main.java.university.model.Module::getName, String.CASE_INSENSITIVE_ORDER));
         int numberShown = 0;
         for (Module module : sortedModules) {
             if (courseModuleCodes != null && courseModuleCodes.contains(module.getCode())) {

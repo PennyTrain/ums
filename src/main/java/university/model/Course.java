@@ -1,4 +1,4 @@
-package main.java.university;
+package main.java.university.model;
 
 import com.google.gson.annotations.SerializedName;
 import java.util.ArrayList;

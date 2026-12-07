@@ -1,4 +1,4 @@
-package main.java.university;
+package main.java.university.ui;
 
 import javax.swing.*;
 import java.awt.*;

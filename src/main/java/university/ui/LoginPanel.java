@@ -1,4 +1,7 @@
-package main.java.university;
+package main.java.university.ui;
+
+import main.java.university.service.AuthenticationService;
+import main.java.university.model.User;
 
 import javax.swing.*;
 import java.awt.*;

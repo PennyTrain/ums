@@ -1,5 +1,11 @@
 package main.java.university;
 
+import main.java.university.data.ImportJson;
+import main.java.university.model.Course;
+import main.java.university.model.Module;
+import main.java.university.model.User;
+import main.java.university.ui.MainFrame;
+
 import java.io.IOException;
 import java.util.ArrayList;
 import javax.swing.SwingUtilities;

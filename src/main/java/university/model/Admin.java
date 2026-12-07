@@ -1,7 +1,7 @@
-package main.java.university;
+package main.java.university.model;
 
-import main.java.university.Globals.Role;
-import main.java.university.Globals.ActiveStatus;
+import main.java.university.model.Globals.Role;
+import main.java.university.model.Globals.ActiveStatus;
 
 public class Admin extends User {
 

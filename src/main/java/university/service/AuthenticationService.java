@@ -1,4 +1,7 @@
-package main.java.university;
+package main.java.university.service;
+import main.java.university.security.PasswordUtils;
+import main.java.university.model.User;
+
 import java.security.GeneralSecurityException;
 import java.util.ArrayList;
 

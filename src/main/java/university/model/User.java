@@ -1,9 +1,9 @@
-package main.java.university;
+package main.java.university.model;
 
 import com.google.gson.annotations.SerializedName;
 
-import main.java.university.Globals.Role;
-import main.java.university.Globals.ActiveStatus;
+import main.java.university.model.Globals.Role;
+import main.java.university.model.Globals.ActiveStatus;
 
 public abstract class User {
 

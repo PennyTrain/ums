@@ -1,11 +1,13 @@
-package main.java.university;
+package main.java.university.data;
 
 import com.google.gson.Gson;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonParser;
 
-import main.java.university.Globals.Role;
+import main.java.university.model.*;
+import main.java.university.model.Globals.Role;
+import main.java.university.model.Module;
 
 import java.io.IOException;
 import java.nio.file.Files;
@@ -52,9 +54,9 @@ public class ImportJson {
         return courses;
     }
 
-    public static ArrayList<Module> loadModules() throws IOException {
+    public static ArrayList<main.java.university.model.Module> loadModules() throws IOException {
         JsonArray jsonModules = readJsonArray("src/resources/data/modules.json");
-        ArrayList<Module> modules = new ArrayList<>();
+        ArrayList<main.java.university.model.Module> modules = new ArrayList<>();
         for (JsonElement element : jsonModules) {
             modules.add(GSON.fromJson(element, Module.class));
         }

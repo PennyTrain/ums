@@ -1,4 +1,4 @@
-package main.java.university;
+package main.java.university.security;
 
 import javax.crypto.SecretKeyFactory;
 import javax.crypto.spec.PBEKeySpec;
