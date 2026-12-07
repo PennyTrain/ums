@@ -12,7 +12,8 @@ public abstract class User {
     @SerializedName("first_name")
     private String firstName;
 
-    private String password;
+    @SerializedName("password_hash")
+    private String passwordHash;
 
     @SerializedName("last_name")
     private String lastName;
@@ -22,15 +23,16 @@ public abstract class User {
     private Role role;
     private ActiveStatus active;
 
-    public User(int id, String firstName, String password, String lastName,
-                String email, String department,
+    public User(int id, String firstName, String lastName,
+                String email, String department, String passwordHash,
                 Role role, ActiveStatus active) {
+
         this.id = id;
         this.firstName = firstName;
-        this.password = password;
         this.lastName = lastName;
         this.email = email;
         this.department = department;
+        this.passwordHash = passwordHash;
         this.role = role;
         this.active = active;
     }
@@ -42,7 +44,6 @@ public abstract class User {
     public String getFullName() {
         return firstName + " " + lastName;
     }
-    public String getPassword() { return password; }
 
     public String getEmail() {
         return email;
@@ -67,8 +68,10 @@ public abstract class User {
     public boolean isActive() {
         return active == ActiveStatus.ACTIVE;
     }
-// for when password change
-    public void setPassword(String password) { this.password = password; }
+
+    public String getPasswordHash() { return passwordHash; }
+
+    public void setPasswordHash(String passwordHash) { this.passwordHash = passwordHash; }
 
     @Override
     public String toString() {
