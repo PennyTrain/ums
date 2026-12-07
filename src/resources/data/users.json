@@ -12072,7 +12072,8 @@
     "email": "lrohlfing4@admin.ch",
     "avatar": "https://robohash.org/architectoconsequaturest.png?size=50x50&set=set1",
     "department": "Social Work",
-    "course_code": "SW001"
+    "course_code": "SW001",
+    "password": "1234567890"
   },
   {
     "id": 1006,
@@ -14257,7 +14258,8 @@
     "last_name": "Morgan",
     "email": "alex.morgan@example.com",
     "department": "Administration",
-    "course_code": null
+    "course_code": null,
+    "password": "1234567890"
   },
   {
     "id": 1152,
@@ -14267,6 +14269,7 @@
     "last_name": "Taylor",
     "email": "jamie.taylor@example.com",
     "department": "Administration",
-    "course_code": null
+    "course_code": null,
+    "password": "1234567890"
   }
 ]
