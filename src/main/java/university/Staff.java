@@ -14,10 +14,10 @@ public class Staff extends User {
     private String courseCode;
 
     public Staff(int id, String firstName, String lastName,
-                 String email, String department,
+                 String email, String department, String password,
                  int weeklyHours, int maxModules, String courseCode, ActiveStatus active) {
 
-        super(id, firstName, lastName, email, department,
+        super(id, firstName, lastName, email, department, password,
                 Role.STAFF, active);
 
         this.weeklyHours = weeklyHours;

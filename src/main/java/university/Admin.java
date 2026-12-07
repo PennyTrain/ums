@@ -5,9 +5,9 @@ import main.java.university.Globals.ActiveStatus;
 
 public class Admin extends User {
 
-    public Admin(int id, String firstName, String lastName,
+    public Admin(int id, String firstName, String lastName, String password,
                  String email, String department, ActiveStatus active) {
-        super(id, firstName, lastName, email, department,
+        super(id, firstName, lastName, password, email, department,
                 Role.ADMIN, active);
     }
 }
