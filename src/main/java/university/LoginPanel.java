@@ -3,15 +3,20 @@ package main.java.university;
 import javax.swing.*;
 import java.awt.*;
 import java.util.Arrays;
+import java.security.GeneralSecurityException;
+import java.util.function.Consumer;
 
 public class LoginPanel extends JPanel {
 
     private JTextField usernameField;
     private JPasswordField passwordField;
     private JLabel messageLabel;
-    private Runnable onLoginSuccess;
+    private AuthenticationService authenticationService;
+    private Consumer<User> onLoginSuccess;
 
-    public LoginPanel(Runnable onLoginSuccess) {
+    public LoginPanel(AuthenticationService authenticationService,
+                      Consumer<User> onLoginSuccess) {
+        this.authenticationService = authenticationService;
         this.onLoginSuccess = onLoginSuccess;
         this.setLayout(new BorderLayout(10, 15));
         this.setBorder(BorderFactory.createEmptyBorder(20, 20, 20, 20));
@@ -30,7 +35,7 @@ public class LoginPanel extends JPanel {
                 new GridLayout(0, 2, 10, 10)
         );
 
-        formPanel.add(new JLabel("Username:"));
+        formPanel.add(new JLabel("Email:"));
         formPanel.add(usernameField);
 
         formPanel.add(new JLabel("Password:"));
@@ -54,24 +59,35 @@ public class LoginPanel extends JPanel {
 
     private void attemptLogin() {
 
-        String username = usernameField.getText().trim();
+        String email = usernameField.getText().trim();
         char[] password = passwordField.getPassword();
 
-        boolean validLogin =
-                username.equals("admin")
-                        && Arrays.equals(
-                        password,
-                        new char[]{'a', 'd', 'm', 'i', 'n'}
-                );
+        messageLabel.setForeground(Color.RED);
 
-        Arrays.fill(password, '\0');
-        passwordField.setText("");
+        try {
+            if (email.isEmpty() || password.length == 0) {
+                messageLabel.setText("Please enter your email and password.");
+                return;
+            }
 
-        if (validLogin) {
-            onLoginSuccess.run();
-        } else {
-            messageLabel.setForeground(Color.RED);
-            messageLabel.setText("Incorrect username or password.");
+            User user = authenticationService.login(email, password);
+
+            if (user == null) {
+                messageLabel.setText("Unable to log in. Check your email and password.");
+                return;
+            }
+
+            onLoginSuccess.accept(user);
+
+        } catch (GeneralSecurityException e) {
+
+            messageLabel.setText("Unable to check your login. Please try again.");
+            e.printStackTrace();
+
+        } finally {
+
+            Arrays.fill(password, '\0');
+            passwordField.setText("");
         }
     }
 }

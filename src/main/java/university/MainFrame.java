@@ -15,15 +15,18 @@ public class MainFrame extends JFrame {
     private JPanel navPanel, contentPanel, footerPanel, loginPanel;
     private JLabel userLabel, passwordLabel, message;
     private JButton homeButton, coursesButton, studentsButton, staffButton, modulesButton, adminButton;
+    private JButton logoutButton;
     private ArrayList<User> users;
     private ArrayList<Course> courses;
     private ArrayList<Module> modules;
+    private AuthenticationService authenticationService;
+    private User currentUser;
 
     public MainFrame(ArrayList<User> users, ArrayList<Course> courses, ArrayList<Module> modules) {
         this.users = users;
         this.courses = courses;
         this.modules = modules;
-
+        this.authenticationService = new AuthenticationService(users);
         this.setTitle("University Course Management");
         this.setSize(600, 600);
         this.setLayout(new BorderLayout());
@@ -41,6 +44,7 @@ public class MainFrame extends JFrame {
         staffButton = new JButton("Staff");
         modulesButton = new JButton("Modules");
         adminButton = new JButton("Administrators");
+        logoutButton = new JButton("Logout");
 
         // Register listeners once; reuse these buttons on the home page.
         homeButton.addActionListener(e -> showHome());
@@ -49,6 +53,7 @@ public class MainFrame extends JFrame {
         coursesButton.addActionListener(e -> showCourses());
         modulesButton.addActionListener(e -> showModules());
         adminButton.addActionListener(e -> showUsers(Role.ADMIN));
+        logoutButton.addActionListener(e -> logout());
         navPanel.add(homeButton);
         this.add(navPanel, BorderLayout.NORTH);
 
@@ -68,20 +73,29 @@ public class MainFrame extends JFrame {
         contentPanel.removeAll();
         contentPanel.setLayout(new BorderLayout());
 
-        // Hide navigation while the login form is displayed.
         navPanel.setVisible(false);
 
-        LoginPanel loginPanel = new LoginPanel(() -> {
+        LoginPanel loginPanel = new LoginPanel(
+                authenticationService,
 
-            navPanel.setVisible(true);
-            showHome();
-
-        });
+                user -> {
+                    currentUser = user;
+                    navPanel.setVisible(true);
+                    showHome();
+                }
+        );
 
         contentPanel.add(loginPanel, BorderLayout.CENTER);
 
         contentPanel.revalidate();
         contentPanel.repaint();
+    }
+
+    private void logout() {
+
+        currentUser = null;
+
+        showLogin();
     }
 
     private void showHome() {
@@ -97,6 +111,7 @@ public class MainFrame extends JFrame {
         menuPanel.add(coursesButton);
         menuPanel.add(modulesButton);
         menuPanel.add(adminButton);
+        menuPanel.add(logoutButton);
 
         contentPanel.add(heading, BorderLayout.NORTH);
         contentPanel.add(menuPanel, BorderLayout.CENTER);
