@@ -5,14 +5,16 @@ import java.awt.*;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashSet;
-
+//https://docs.oracle.com/javase/8/docs/api/java/awt/event/MouseAdapter.html
+import java.awt.event.MouseAdapter;
+import java.awt.event.MouseEvent;
 import main.java.university.Globals.Role;
 
 public class MainFrame extends JFrame {
 
-    private JPanel navPanel, contentPanel, footerPanel;
-    private JButton homeButton, coursesButton, studentsButton;
-    private JButton staffButton, modulesButton, adminButton;
+    private JPanel navPanel, contentPanel, footerPanel, loginPanel;
+    private JLabel userLabel, passwordLabel, message;
+    private JButton homeButton, coursesButton, studentsButton, staffButton, modulesButton, adminButton;
     private ArrayList<User> users;
     private ArrayList<Course> courses;
     private ArrayList<Module> modules;
@@ -57,8 +59,29 @@ public class MainFrame extends JFrame {
         footerPanel = new JPanel(new FlowLayout(FlowLayout.CENTER, 50, 20));
         footerPanel.setBackground(Color.BLACK);
         this.add(footerPanel, BorderLayout.SOUTH);
-        showHome();
+        showLogin();
         this.setLocationRelativeTo(null);
+    }
+
+    private void showLogin() {
+
+        contentPanel.removeAll();
+        contentPanel.setLayout(new BorderLayout());
+
+        // Hide navigation while the login form is displayed.
+        navPanel.setVisible(false);
+
+        LoginPanel loginPanel = new LoginPanel(() -> {
+
+            navPanel.setVisible(true);
+            showHome();
+
+        });
+
+        contentPanel.add(loginPanel, BorderLayout.CENTER);
+
+        contentPanel.revalidate();
+        contentPanel.repaint();
     }
 
     private void showHome() {
@@ -89,80 +112,47 @@ public class MainFrame extends JFrame {
         for (User user : users) {
             if (user.getRole() == roleToShow) {
                 JPanel userPanel = new JPanel(new GridLayout(0, 1));
-                userPanel.setBorder(
-                        BorderFactory.createEmptyBorder(10, 10, 10, 10)
-                );
-
-                userPanel.add(
-                        new JLabel("Name: " + user.getFullName())
-                );
-
-                userPanel.add(
-                        new JLabel("ID: " + user.getId())
-                );
-
-                userPanel.add(
-                        new JLabel("Email: " + user.getEmail())
-                );
-
-                userPanel.add(
-                        new JLabel("Role: " + user.getRole())
-                );
-
+                userPanel.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 10));
+                userPanel.add(new JLabel("Name: " + user.getFullName()));
+                userPanel.add(new JLabel("ID: " + user.getId()));
+                userPanel.add(new JLabel("Email: " + user.getEmail()));
+                userPanel.add(new JLabel("Role: " + user.getRole()));
                 contentPanel.add(userPanel);
                 numberShown++;
             }
         }
-
         if (numberShown == 0) {
-            contentPanel.add(
-                    new JLabel("No users found for role: " + roleToShow)
-            );
+            contentPanel.add(new JLabel("No users found for role: " + roleToShow));
         }
-
         contentPanel.revalidate();
         contentPanel.repaint();
     }
 
     private void showCourses() {
-
         contentPanel.removeAll();
         contentPanel.setLayout(new GridLayout(0, 1, 10, 10));
-
         for (Course course : courses) {
-
-            JPanel coursePanel = new JPanel(
-                    new GridLayout(0, 1)
-            );
-
-            coursePanel.setBorder(
-                    BorderFactory.createEmptyBorder(10, 10, 10, 10)
-            );
-
-            coursePanel.add(
-                    new JLabel("Course: " + course.getName())
-            );
-
-            coursePanel.add(
-                    new JLabel("Code: " + course.getCode())
-            );
-
-            coursePanel.add(
-                    new JLabel("Department: " + course.getDepartment())
-            );
-
-            contentPanel.add(coursePanel);
-        }
-
-        if (courses.isEmpty()) {
-            contentPanel.add(
-                    new JLabel("No courses found.")
-            );
-        }
-
+            JPanel coursePanel = new JPanel(new GridLayout(0, 1));
+            coursePanel.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 10));
+            coursePanel.add(new JLabel("Course: " + course.getName()));
+            coursePanel.add(new JLabel("Code: " + course.getCode()));
+            coursePanel.add(new JLabel("Department: " + course.getDepartment()));
+            MouseAdapter courseClick = new MouseAdapter() {
+                @Override
+                public void mouseClicked(MouseEvent e) {
+                    showCourseDetails(course);
+                }
+            };
+            coursePanel.addMouseListener(courseClick);
+            for (Component component : coursePanel.getComponents()) {
+                component.addMouseListener(courseClick);
+            }
+            contentPanel.add(coursePanel);}
+        if (courses.isEmpty()) {contentPanel.add(new JLabel("No courses found."));}
         contentPanel.revalidate();
         contentPanel.repaint();
     }
+
     //    https://www.geeksforgeeks.org/java/hashset-in-java/
     private void showModules() {
         contentPanel.removeAll();
@@ -198,4 +188,94 @@ public class MainFrame extends JFrame {
         contentPanel.revalidate();
         contentPanel.repaint();
     }
+
+    private void showCourseDetails(Course course) {
+
+        contentPanel.removeAll();
+        contentPanel.setLayout(new BorderLayout(0, 15));
+
+        JLabel heading = new JLabel(
+                course.getName(),
+                SwingConstants.CENTER
+        );
+
+        JButton viewModulesButton = new JButton("View modules");
+        JButton viewStudentsButton = new JButton("View students");
+
+        viewModulesButton.addActionListener(
+                e -> showModulesForCourse(course)
+        );
+
+        viewStudentsButton.addActionListener(
+                e -> showStudentsOnCourse(course)
+        );
+
+        JPanel actionsPanel = new JPanel(new FlowLayout());
+
+        actionsPanel.add(viewModulesButton);
+        actionsPanel.add(viewStudentsButton);
+
+        contentPanel.add(heading, BorderLayout.NORTH);
+        contentPanel.add(actionsPanel, BorderLayout.CENTER);
+
+        contentPanel.revalidate();
+        contentPanel.repaint();
+    }
+
+    private void showModulesForCourse(Course course) {
+        contentPanel.removeAll();
+        contentPanel.setLayout(new GridLayout(0,1,10,10));
+        ArrayList<String> courseModuleCodes = course.getModuleCodes();
+        ArrayList<Module> sortedModules = new ArrayList<>(modules);
+        sortedModules.sort(Comparator.comparing(Module::getName, String.CASE_INSENSITIVE_ORDER));
+        int numberShown = 0;
+        for (Module module : sortedModules) {
+            if (courseModuleCodes != null && courseModuleCodes.contains(module.getCode())) {
+                JPanel modulePanel = new JPanel(new GridLayout(0,1));
+                modulePanel.add(new JLabel("Module Name: " + module.getName()));
+                modulePanel.add(new JLabel("Code: " + module.getCode()));
+                modulePanel.add(new JLabel("Academic Year: " + module.getAcademicYear()));
+                contentPanel.add(modulePanel);
+                numberShown++;
+            }
+        }
+        if (numberShown == 0) {
+            contentPanel.add(new JLabel("no modules found for " + course.getName()));
+        }
+        contentPanel.revalidate();
+        contentPanel.repaint();
+    }
+
+    private void showStudentsOnCourse(Course course) {
+        ArrayList<Student> studentsOnCourse = new ArrayList<>();
+        for (User user : users) {
+            // Check whether this object is a Student.
+            if (user instanceof Student) {
+                // Access the same object through a Student reference.
+                Student student = (Student) user;
+                if (course.getCode().equals(student.getCourseCode())) {
+                    studentsOnCourse.add(student);
+                }
+            }
+        }
+        studentsOnCourse.sort(Comparator.comparing(User::getFullName, String.CASE_INSENSITIVE_ORDER));
+        contentPanel.removeAll();
+        contentPanel.setLayout(new GridLayout(0, 1, 10, 10));
+        for (User student : studentsOnCourse) {
+            JPanel studentPanel = new JPanel(new GridLayout(0, 1));
+            studentPanel.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 10));
+            studentPanel.add(new JLabel("Name: " + student.getFullName()));
+            studentPanel.add(new JLabel("ID: " + student.getId()));
+            studentPanel.add(new JLabel("Email: " + student.getEmail()));
+            contentPanel.add(studentPanel);
+        }
+
+        if (studentsOnCourse.isEmpty()) {contentPanel.add(new JLabel("No students found for " + course.getName()));
+        }
+
+        contentPanel.revalidate();
+        contentPanel.repaint();
+    }
+
+
 }
