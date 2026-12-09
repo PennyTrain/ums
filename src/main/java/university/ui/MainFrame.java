@@ -9,12 +9,10 @@ import java.util.HashSet;
 import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
 
+import main.java.university.model.*;
+import main.java.university.model.Module;
 import main.java.university.service.AuthenticationService;
 import main.java.university.model.Globals.Role;
-import main.java.university.model.Course;
-import main.java.university.model.Module;
-import main.java.university.model.Student;
-import main.java.university.model.User;
 
 public class MainFrame extends JFrame {
 
@@ -67,9 +65,6 @@ public class MainFrame extends JFrame {
         contentPanel = new JPanel();
         contentPanel.setBackground(Color.GRAY);
         this.add(new JScrollPane(contentPanel), BorderLayout.CENTER);
-        footerPanel = new JPanel(new FlowLayout(FlowLayout.CENTER, 50, 20));
-        footerPanel.setBackground(Color.BLACK);
-        this.add(footerPanel, BorderLayout.SOUTH);
         showLogin();
         this.setLocationRelativeTo(null);
     }
@@ -103,6 +98,8 @@ public class MainFrame extends JFrame {
 
         showLogin();
     }
+
+
 
     private void showHome() {
         contentPanel.removeAll();
@@ -298,5 +295,102 @@ public class MainFrame extends JFrame {
         contentPanel.repaint();
     }
 
+    private int getNextUserId() {
+        int highestId = 0;
+        for (User user : users) {highestId = Math.max(highestId, user.getId());}
+        return highestId + 1;
+    }
 
+    private boolean canCreateUsers() {
+
+        return currentUser != null
+                && currentUser.isActive()
+                && currentUser.getRole() == Role.ADMIN;
+    }
+
+    private void showCreateUserPanel() {
+
+        if (!canCreateUsers()) {
+
+            JOptionPane.showMessageDialog(
+                    this,
+                    "Only administrators can create users."
+            );
+
+            return;
+        }
+
+        contentPanel.removeAll();
+        contentPanel.setLayout(new BorderLayout());
+
+        CreateUserPanel panel = new CreateUserPanel(
+                getNextUserId(),
+
+                newUser -> {
+                    createUser(newUser);
+                    showHome();
+                }
+        );
+
+        contentPanel.add(panel, BorderLayout.CENTER);
+
+        contentPanel.revalidate();
+        contentPanel.repaint();
+    }
+
+    private void createUser(User newUser) {
+
+        if (!canCreateUsers()) {
+            throw new SecurityException(
+                    "Only administrators can create users."
+            );
+        }
+
+        for (User existingUser : users) {
+
+            if (existingUser.getId() == newUser.getId()) {
+                throw new IllegalArgumentException(
+                        "That ID is already used. Reopen the creation form."
+                );
+            }
+
+            if (newUser.getEmail().equalsIgnoreCase(
+                    existingUser.getEmail())) {
+
+                throw new IllegalArgumentException(
+                        "An account already uses that email address."
+                );
+            }
+        }
+
+        String courseCode = null;
+
+        if (newUser instanceof Student) {
+            courseCode = ((Student) newUser).getCourseCode();
+
+        } else if (newUser instanceof Staff) {
+            courseCode = ((Staff) newUser).getCourseCode();
+        }
+
+        if (courseCode != null) {
+
+            boolean courseExists = false;
+
+            for (Course course : courses) {
+
+                if (course.getCode().equals(courseCode)) {
+                    courseExists = true;
+                    break;
+                }
+            }
+
+            if (!courseExists) {
+                throw new IllegalArgumentException(
+                        "That course code does not exist."
+                );
+            }
+        }
+
+        users.add(newUser);
+    }
 }
