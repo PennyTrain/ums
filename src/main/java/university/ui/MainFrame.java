@@ -11,6 +11,7 @@ import java.awt.event.MouseEvent;
 
 import main.java.university.model.*;
 import main.java.university.model.Module;
+import main.java.university.model.Course;
 import main.java.university.service.AuthenticationService;
 import main.java.university.model.Globals.Role;
 
@@ -18,57 +19,69 @@ public class MainFrame extends JFrame {
 
     private JPanel navPanel, contentPanel, footerPanel, loginPanel;
     private JLabel userLabel, passwordLabel, message;
-    private JButton homeButton, coursesButton, studentsButton, staffButton, modulesButton, adminButton;
-    private JButton logoutButton;
+    private JButton homeButton, usersButton, coursesButton,
+            modulesButton, logoutButton;
     private ArrayList<User> users;
     private ArrayList<Course> courses;
-    private ArrayList<main.java.university.model.Module> modules;
+    private ArrayList<Module> modules;
+    private ArrayList<Department> departments;
     private AuthenticationService authenticationService;
     private User currentUser;
 
-    public MainFrame(ArrayList<User> users, ArrayList<Course> courses, ArrayList<main.java.university.model.Module> modules) {
+    public MainFrame(ArrayList<User> users,
+                     ArrayList<Course> courses,
+                     ArrayList<Module> modules,
+                     ArrayList<Department> departments) {
+
         this.users = users;
         this.courses = courses;
         this.modules = modules;
+        this.departments = departments;
+
         this.authenticationService = new AuthenticationService(users);
+
         this.setTitle("University Course Management");
         this.setSize(600, 600);
         this.setLayout(new BorderLayout());
         this.setDefaultCloseOperation(WindowConstants.EXIT_ON_CLOSE);
 
-        // Only the Home button belongs in the navbar.
+        // Navbar.
         navPanel = new JPanel(
                 new FlowLayout(FlowLayout.LEFT, 15, 10)
         );
+
         navPanel.setBackground(Color.BLACK);
 
+        // Navigation buttons.
         homeButton = new JButton("Home");
+        usersButton = new JButton("Users");
         coursesButton = new JButton("Courses");
-        studentsButton = new JButton("Students");
-        staffButton = new JButton("Staff");
         modulesButton = new JButton("Modules");
-        adminButton = new JButton("Administrators");
         logoutButton = new JButton("Logout");
 
-        // Register listeners once; reuse these buttons on the home page.
         homeButton.addActionListener(e -> showHome());
-        studentsButton.addActionListener(e -> showUsers(Role.STUDENT));
-        staffButton.addActionListener(e -> showUsers(Role.STAFF));
-        coursesButton.addActionListener(e -> showCourses());
-        modulesButton.addActionListener(e -> showModules());
-        adminButton.addActionListener(e -> showUsers(Role.ADMIN));
+        usersButton.addActionListener(e -> showUsersPanel());
+        coursesButton.addActionListener(e -> showCoursesPanel());
+//        modulesButton.addActionListener(e -> showModules());
+        modulesButton.addActionListener(e -> showModulesPanel());
         logoutButton.addActionListener(e -> logout());
+
         navPanel.add(homeButton);
+
         this.add(navPanel, BorderLayout.NORTH);
 
-        // All pages share this scrollable content area.
+        // Shared scrollable content area.
         contentPanel = new JPanel();
         contentPanel.setBackground(Color.GRAY);
-        this.add(new JScrollPane(contentPanel), BorderLayout.CENTER);
+
+        this.add(
+                new JScrollPane(contentPanel),
+                BorderLayout.CENTER
+        );
+
         showLogin();
         this.setLocationRelativeTo(null);
     }
-
     private void showLogin() {
 
         contentPanel.removeAll();
@@ -99,8 +112,6 @@ public class MainFrame extends JFrame {
         showLogin();
     }
 
-
-
     private void showHome() {
         contentPanel.removeAll();
         contentPanel.setLayout(new BorderLayout(0, 15));
@@ -109,39 +120,14 @@ public class MainFrame extends JFrame {
         heading.setBorder(BorderFactory.createEmptyBorder(20, 10, 0, 10));
         JPanel menuPanel = new JPanel(new GridLayout(0, 2, 15, 15));
         menuPanel.setBorder(BorderFactory.createEmptyBorder(20, 20, 20, 20));
-        menuPanel.add(studentsButton);
-        menuPanel.add(staffButton);
+        menuPanel.add(usersButton);
         menuPanel.add(coursesButton);
         menuPanel.add(modulesButton);
-        menuPanel.add(adminButton);
         menuPanel.add(logoutButton);
 
         contentPanel.add(heading, BorderLayout.NORTH);
         contentPanel.add(menuPanel, BorderLayout.CENTER);
 
-        contentPanel.revalidate();
-        contentPanel.repaint();
-    }
-
-    private void showUsers(Role roleToShow) {
-        contentPanel.removeAll();
-        contentPanel.setLayout(new GridLayout(0, 1, 10, 10));
-        int numberShown = 0;
-        for (User user : users) {
-            if (user.getRole() == roleToShow) {
-                JPanel userPanel = new JPanel(new GridLayout(0, 1));
-                userPanel.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 10));
-                userPanel.add(new JLabel("Name: " + user.getFullName()));
-                userPanel.add(new JLabel("ID: " + user.getId()));
-                userPanel.add(new JLabel("Email: " + user.getEmail()));
-                userPanel.add(new JLabel("Role: " + user.getRole()));
-                contentPanel.add(userPanel);
-                numberShown++;
-            }
-        }
-        if (numberShown == 0) {
-            contentPanel.add(new JLabel("No users found for role: " + roleToShow));
-        }
         contentPanel.revalidate();
         contentPanel.repaint();
     }
@@ -172,41 +158,6 @@ public class MainFrame extends JFrame {
     }
 
     //    https://www.geeksforgeeks.org/java/hashset-in-java/
-    private void showModules() {
-        contentPanel.removeAll();
-        contentPanel.setLayout(new GridLayout(0, 1, 10, 10));
-        HashSet<String> displayedNames = new HashSet<>();
-        // Sort a copy so the imported list keeps its original order.
-        ArrayList<main.java.university.model.Module> sortedModules = new ArrayList<>(modules);
-        sortedModules.sort(
-                Comparator.comparing(
-                        main.java.university.model.Module::getName,
-                        String.CASE_INSENSITIVE_ORDER
-                )
-        );
-        for (main.java.university.model.Module module : sortedModules) {
-            String name = module.getName();
-            // Display the first record for each exact module name.
-            if (displayedNames.contains(name)) {
-                continue;
-            }
-            displayedNames.add(name);
-            JPanel modulePanel = new JPanel(new GridLayout(0, 1));
-            modulePanel.setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 10));
-            modulePanel.add(new JLabel("Module Name: " + name));
-            modulePanel.add(new JLabel("Code: " + module.getCode()));
-            modulePanel.add(new JLabel("Academic Year: " + module.getAcademicYear()));
-            contentPanel.add(modulePanel);
-        }
-        if (modules.isEmpty()) {
-            contentPanel.add(
-                    new JLabel("No modules found.")
-            );
-        }
-        contentPanel.revalidate();
-        contentPanel.repaint();
-    }
-
     private void showCourseDetails(Course course) {
 
         contentPanel.removeAll();
@@ -244,11 +195,18 @@ public class MainFrame extends JFrame {
         contentPanel.removeAll();
         contentPanel.setLayout(new GridLayout(0,1,10,10));
         ArrayList<String> courseModuleCodes = course.getModuleCodes();
-        ArrayList<main.java.university.model.Module> sortedModules = new ArrayList<>(modules);
-        sortedModules.sort(Comparator.comparing(main.java.university.model.Module::getName, String.CASE_INSENSITIVE_ORDER));
+        ArrayList<main.java.university.model.Module> sortedModules =
+                new ArrayList<>(modules);
+        sortedModules.sort(
+                Comparator.comparing(
+                        main.java.university.model.Module::getName,
+                        String.CASE_INSENSITIVE_ORDER
+                )
+        );
         int numberShown = 0;
         for (Module module : sortedModules) {
-            if (courseModuleCodes != null && courseModuleCodes.contains(module.getCode())) {
+            if (courseModuleCodes != null && courseModuleCodes.contains(
+                    module.getCode())) {
                 JPanel modulePanel = new JPanel(new GridLayout(0,1));
                 modulePanel.add(new JLabel("Module Name: " + module.getName()));
                 modulePanel.add(new JLabel("Code: " + module.getCode()));
@@ -258,7 +216,9 @@ public class MainFrame extends JFrame {
             }
         }
         if (numberShown == 0) {
-            contentPanel.add(new JLabel("no modules found for " + course.getName()));
+            contentPanel.add(new JLabel(
+                    "no modules found for " + course.getName()
+            ));
         }
         contentPanel.revalidate();
         contentPanel.repaint();
@@ -276,7 +236,9 @@ public class MainFrame extends JFrame {
                 }
             }
         }
-        studentsOnCourse.sort(Comparator.comparing(User::getFullName, String.CASE_INSENSITIVE_ORDER));
+        studentsOnCourse.sort(Comparator.comparing(
+                User::getFullName, String.CASE_INSENSITIVE_ORDER
+        ));
         contentPanel.removeAll();
         contentPanel.setLayout(new GridLayout(0, 1, 10, 10));
         for (User student : studentsOnCourse) {
@@ -288,7 +250,8 @@ public class MainFrame extends JFrame {
             contentPanel.add(studentPanel);
         }
 
-        if (studentsOnCourse.isEmpty()) {contentPanel.add(new JLabel("No students found for " + course.getName()));
+        if (studentsOnCourse.isEmpty()) {contentPanel.add(
+                new JLabel("No students found for " + course.getName()));
         }
 
         contentPanel.revalidate();
@@ -311,7 +274,6 @@ public class MainFrame extends JFrame {
     private void showCreateUserPanel() {
 
         if (!canCreateUsers()) {
-
             JOptionPane.showMessageDialog(
                     this,
                     "Only administrators can create users."
@@ -325,15 +287,67 @@ public class MainFrame extends JFrame {
 
         CreateUserPanel panel = new CreateUserPanel(
                 getNextUserId(),
-
+                courses,
+                departments,
                 newUser -> {
                     createUser(newUser);
-                    showHome();
+                    showUsersPanel();
                 }
         );
 
         contentPanel.add(panel, BorderLayout.CENTER);
 
+        contentPanel.revalidate();
+        contentPanel.repaint();
+    }
+
+    private void showUsersPanel() {
+        // Only allow logged-in, active users into this screen.
+        if (currentUser == null || !currentUser.isActive()) {
+            logout();
+            return;
+        }
+        contentPanel.removeAll();
+        contentPanel.setLayout(new BorderLayout());
+        UsersPanel usersPanel = new UsersPanel(
+                users,
+                canCreateUsers(),
+                () -> showCreateUserPanel()
+        );
+        contentPanel.add(usersPanel, BorderLayout.CENTER);
+        contentPanel.revalidate();
+        contentPanel.repaint();
+    }
+
+    private void showModulesPanel() {
+        if (currentUser == null || !currentUser.isActive()) {
+            logout();
+            return;
+        }
+        contentPanel.removeAll();
+        contentPanel.setLayout(new BorderLayout());
+        ModulesPanel modulesPanel = new ModulesPanel(
+                users,
+                modules
+        );
+        contentPanel.add(modulesPanel, BorderLayout.CENTER);
+        contentPanel.revalidate();
+        contentPanel.repaint();
+    }
+
+    private void showCoursesPanel() {
+        if (currentUser == null || !currentUser.isActive()) {
+            logout();
+            return;
+        }
+        contentPanel.removeAll();
+        contentPanel.setLayout(new BorderLayout());
+        CoursesPanel coursesPanel = new CoursesPanel(
+                users,
+                courses,
+                modules
+        );
+        contentPanel.add(coursesPanel, BorderLayout.CENTER);
         contentPanel.revalidate();
         contentPanel.repaint();
     }
