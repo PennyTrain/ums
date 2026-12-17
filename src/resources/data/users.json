@@ -17671,6 +17671,12 @@
     "avatar": "https://robohash.org/aperiamenimquae.png?size=50x50&set=set1",
     "department": "Law",
     "course_code": "LAW001",
+    "module_codes": [
+      "fec-20",
+      "dad-20",
+      "5bb-20",
+      "58a-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$zakN2rZqTGftXZBopToZsw==$Ypw2wPdLXCxeFZGQkHrl2c0I0Jkkpa9RfHtn+qIppgo="
   },
   {
@@ -17687,6 +17693,9 @@
     "avatar": "https://robohash.org/dignissimosrecusandaenostrum.png?size=50x50&set=set1",
     "department": "Engineering",
     "course_code": "MECH001",
+    "module_codes": [
+      "3e5-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$9yrjuMvpt8klQuHiq2sl7g==$QGGbG7ceGO5iNQzprauYRsKpakpEgHHUhgAzSBsWTEw="
   },
   {
@@ -17703,6 +17712,7 @@
     "avatar": "https://robohash.org/etrerumveritatis.png?size=50x50&set=set1",
     "department": "",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$7DPm9GVbgD9sUpIXw8i4jg==$GU6bKVtyaIF0nWI59RAf/7LuKUiAfikUQO9I8cW0fug="
   },
   {
@@ -17719,6 +17729,12 @@
     "avatar": "https://robohash.org/evenietsunttemporibus.png?size=50x50&set=set1",
     "department": "Theatre",
     "course_code": "THE001",
+    "module_codes": [
+      "057-20",
+      "245-20",
+      "3fa-20",
+      "aca-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$NNvWHVrr0+L20eiVy6B74A==$DldHEAcBH+70CAwc7+Z3pfSW4eW82cwHUhrYGAV+aFA="
   },
   {
@@ -17735,6 +17751,12 @@
     "avatar": "https://robohash.org/architectoconsequaturest.png?size=50x50&set=set1",
     "department": "Social Work",
     "course_code": "SW001",
+    "module_codes": [
+      "523-20",
+      "044-20",
+      "d4b-20",
+      "dc0-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$mohVOOyWeZty8TYc3BiMyA==$P9qxuziQHXbnDeBd7P03EbHCKMUsDtiu6KDDHzKDZEI="
   },
   {
@@ -17751,6 +17773,12 @@
     "avatar": "https://robohash.org/accusantiumducimusnecessitatibus.png?size=50x50&set=set1",
     "department": "Fine Art",
     "course_code": "ART001",
+    "module_codes": [
+      "435-20",
+      "0f7-20",
+      "b9f-20",
+      "f14-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$FH0axnHZh6bGTppkYzeihA==$/wgCc55UrG4IA07k1OQtGxUvXl313bn1HF+P4Oj17wE="
   },
   {
@@ -17767,6 +17795,7 @@
     "avatar": "https://robohash.org/aperiamveniamaliquid.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$0yE9+FtD5CzXvqXb9kzxhw==$WvAN7aFAx2p5Vf+Bct0NUBkp1wqhZNvG25ABDvOv5cw="
   },
   {
@@ -17783,6 +17812,9 @@
     "avatar": "https://robohash.org/abexcepturideserunt.png?size=50x50&set=set1",
     "department": "Humanities",
     "course_code": "HIS001",
+    "module_codes": [
+      "49e-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$M+EOGeSa6XES5OsrGvdCSA==$Gmy18+XS3C4dbOSb2KcjQFigMiQ+karcOuOWkmvcd7Y="
   },
   {
@@ -17799,6 +17831,13 @@
     "avatar": "https://robohash.org/quiaeligendihic.png?size=50x50&set=set1",
     "department": "Engineering Computing and Design",
     "course_code": "CS001",
+    "module_codes": [
+      "407-20",
+      "9e4-20",
+      "d16-20",
+      "df1-20",
+      "6e1-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$4oUEKcLSJ8eADEu4mDnNXw==$O2sEYTePiUn8DpN7oIL4HViH6uqiAHkQf+PqcOjL1QM="
   },
   {
@@ -17815,6 +17854,11 @@
     "avatar": "https://robohash.org/delenitivoluptatumut.png?size=50x50&set=set1",
     "department": "Law",
     "course_code": "LAW001",
+    "module_codes": [
+      "fec-20",
+      "dad-20",
+      "5bb-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$46kqho+pkDEbS/v4qCBT4A==$W0j7qbGZm83YYeOH4aOIaHlkDYAiAWHu0s9kmz4T8Jo="
   },
   {
@@ -17831,6 +17875,12 @@
     "avatar": "https://robohash.org/rationeeaqueet.png?size=50x50&set=set1",
     "department": "Dance",
     "course_code": "DAN001",
+    "module_codes": [
+      "6ac-20",
+      "d32-20",
+      "bde-20",
+      "a5f-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$/lh8qZlG6H1TPlxR40KvLw==$xy7JKPyu1RovZtRT4KOF8TgAKLyfdcYpXRPTS7TODWA="
   },
   {
@@ -17847,6 +17897,10 @@
     "avatar": "https://robohash.org/laboriosamquisquamperspiciatis.png?size=50x50&set=set1",
     "department": "Outdoor Adventure Education",
     "course_code": "OUT001",
+    "module_codes": [
+      "55e-20",
+      "19d-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$fUvg6ECcCpfKoNULOJpt8Q==$aEEr7L2WXIbgeKdp81AQDJxY4NxuTAQ89LNh3egqDZY="
   },
   {
@@ -17863,6 +17917,12 @@
     "avatar": "https://robohash.org/porroremab.png?size=50x50&set=set1",
     "department": "Fine Art",
     "course_code": "ART001",
+    "module_codes": [
+      "435-20",
+      "0f7-20",
+      "b9f-20",
+      "f14-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$qKh9ierF5BVZY6dEAHVUXA==$xuaNh2XMBsZYBjTKruznBT8Dg4kfRy8XyE9aFh0lY50="
   },
   {
@@ -17879,6 +17939,7 @@
     "avatar": "https://robohash.org/verominimaamet.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$woGJMTK+Q7hGQuuMpL0/yw==$EAonrb0BWjEAzKkvEdypyuIGJyxxaODNlzR1HV8uWYs="
   },
   {
@@ -17895,6 +17956,12 @@
     "avatar": "https://robohash.org/repudiandaefugarem.png?size=50x50&set=set1",
     "department": "Physiotherapy",
     "course_code": "PHY001",
+    "module_codes": [
+      "674-20",
+      "d38-20",
+      "522-20",
+      "e27-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$6hyyjDHpWhvkT0TeFyUzPg==$kCS8vWTy+EViKksQuxuhCi2Q56yKt/T3tsPEMPac/lc="
   },
   {
@@ -17911,6 +17978,11 @@
     "avatar": "https://robohash.org/doloreslaboreest.png?size=50x50&set=set1",
     "department": "Social Work",
     "course_code": "SW001",
+    "module_codes": [
+      "523-20",
+      "044-20",
+      "d4b-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$OpTP0+8+hDxxaGjlgEJr6w==$N7LIcDA5O3mBvea1vlSAe97yXUDVdX3CQYRXiF7dgEs="
   },
   {
@@ -17927,6 +17999,12 @@
     "avatar": "https://robohash.org/distinctioerrorveritatis.png?size=50x50&set=set1",
     "department": "Law",
     "course_code": "LAW001",
+    "module_codes": [
+      "58a-20",
+      "fec-20",
+      "dad-20",
+      "5bb-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$HIHT+KnVj8Z9sdYqmkoZKg==$xQFKQbMk/N8W4A5ysp2Dl5BfgTAfpDJCjHboadHnyk4="
   },
   {
@@ -17943,6 +18021,7 @@
     "avatar": "https://robohash.org/eosconsequatureligendi.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$1JM0lN0C5dheBKSWgujfNw==$zR20f/w9AqjdD36UDYrtpQ6LnzJLIj9nmnXCLkr2Dro="
   },
   {
@@ -17959,6 +18038,12 @@
     "avatar": "https://robohash.org/dolorquispossimus.png?size=50x50&set=set1",
     "department": "Physiotherapy",
     "course_code": "PHY001",
+    "module_codes": [
+      "674-20",
+      "d38-20",
+      "522-20",
+      "e27-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$looXHFuo355J0BfXULth4g==$zjY/UYaIxHF5jxuMsQD4D23yolSdJ5XA95DaoftQ3AU="
   },
   {
@@ -17975,6 +18060,10 @@
     "avatar": "https://robohash.org/seddoloribusrerum.png?size=50x50&set=set1",
     "department": "Creative",
     "course_code": "CRE001",
+    "module_codes": [
+      "64e-20",
+      "b78-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$8hQptULPSxUFbKYGNvkiLg==$I6UhgyNlOQ1NLUoQ1nzpWMfMCpMUUXaPmWEX8YBW2gE="
   },
   {
@@ -17991,6 +18080,10 @@
     "avatar": "https://robohash.org/excepturiadipisciamet.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "0da-20",
+      "814-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$lZZk3JRJB+q/OYUkvS9VlQ==$5/uEDjPsk3Kwt1c+AEkKsrH5iaAFw3O7RTTK/Mfj14E="
   },
   {
@@ -18007,6 +18100,12 @@
     "avatar": "https://robohash.org/eligendiearumillum.png?size=50x50&set=set1",
     "department": "Humanities",
     "course_code": "HIS001",
+    "module_codes": [
+      "384-20",
+      "df3-20",
+      "f92-20",
+      "49e-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$flpiPa2R3IF62dcmyhH3Lg==$jHPH/1V3dooDZDLPS3I+2VCutbwrmeS5nUZWMoF8s2w="
   },
   {
@@ -18023,6 +18122,9 @@
     "avatar": "https://robohash.org/quiautdolorum.png?size=50x50&set=set1",
     "department": "Engineering",
     "course_code": "MECH001",
+    "module_codes": [
+      "2eb-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$X+du8KYHY0+tBFEtv0G53A==$UZt0cZtZas44R7VY8UzJlShQ23S3Yfp9EXqfbnAJb6o="
   },
   {
@@ -18039,6 +18141,9 @@
     "avatar": "https://robohash.org/maioresaccusantiumconsectetur.png?size=50x50&set=set1",
     "department": "Humanities",
     "course_code": "HIS001",
+    "module_codes": [
+      "384-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$LNZMkt5ZVrETzhQTT5SAgw==$Z+r6CGZeCv0CK2Wz2xvQVdGy4WoFC51fI6+81cOzVNc="
   },
   {
@@ -18055,6 +18160,12 @@
     "avatar": "https://robohash.org/voluptatumreprehenderitsint.png?size=50x50&set=set1",
     "department": "Dance",
     "course_code": "DAN001",
+    "module_codes": [
+      "6ac-20",
+      "d32-20",
+      "bde-20",
+      "a5f-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$CTntBtVcIRm4f0EK7a9fpQ==$zGs4sMYthv7iKacrpf82RfQAne4wArTbP15uIamFkJs="
   },
   {
@@ -18071,6 +18182,12 @@
     "avatar": "https://robohash.org/nesciuntdignissimosqui.png?size=50x50&set=set1",
     "department": "Theatre",
     "course_code": "THE001",
+    "module_codes": [
+      "057-20",
+      "245-20",
+      "3fa-20",
+      "aca-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$NFr4zMdQ+McZ50e4a28KhA==$2bGCq/+l2xphsLgQ3uR7zsvnLWDrCy6JSIoT9LXufOQ="
   },
   {
@@ -18087,6 +18204,11 @@
     "avatar": "https://robohash.org/estnonearum.png?size=50x50&set=set1",
     "department": "Physiotherapy",
     "course_code": "PHY001",
+    "module_codes": [
+      "674-20",
+      "d38-20",
+      "522-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$8Iu1+33xTNnA6DJ/eHpSCw==$PryAuRKXqd/3t5HtOcnoyX4kN/TA5n061UXH1QtYxw0="
   },
   {
@@ -18103,6 +18225,12 @@
     "avatar": "https://robohash.org/doloremquerationemolestiae.png?size=50x50&set=set1",
     "department": "Theatre",
     "course_code": "THE001",
+    "module_codes": [
+      "057-20",
+      "245-20",
+      "3fa-20",
+      "aca-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$tB7bF0bS8eUp26w4RjvgGQ==$nnFOiQI4V5lF/5FRq1zaJA98Fmn1hgzNYJz792TLiFE="
   },
   {
@@ -18119,6 +18247,12 @@
     "avatar": "https://robohash.org/eumenimnihil.png?size=50x50&set=set1",
     "department": "School of Music",
     "course_code": "MUS001",
+    "module_codes": [
+      "001-20",
+      "744-20",
+      "254-20",
+      "642-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$2RdT33n98oetgE92sD4PTg==$i4e7Ge4Lwox2xFn01nXfGD57jBKLCJlxDGVLUEuE+Ro="
   },
   {
@@ -18135,6 +18269,10 @@
     "avatar": "https://robohash.org/iuredoloremquetempora.png?size=50x50&set=set1",
     "department": "School of Music",
     "course_code": "MUS001",
+    "module_codes": [
+      "001-20",
+      "744-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$xxYU2dOb3zj3yJPETMNchA==$N0yBBc9VstlOg823dQ0VMdaUSNzIs5pRn2icS9W1eAI="
   },
   {
@@ -18151,6 +18289,7 @@
     "avatar": "https://robohash.org/suntnonvelit.png?size=50x50&set=set1",
     "department": "",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$uL4UJQ6Z72gy30NBW80B6g==$dhRmm3z11I1mtNv3pRCouN9UmGYBIxQhiNIB55++zfc="
   },
   {
@@ -18167,6 +18306,12 @@
     "avatar": "https://robohash.org/fugafacilisaliquam.png?size=50x50&set=set1",
     "department": "Outdoor Adventure Education",
     "course_code": "OUT001",
+    "module_codes": [
+      "0eb-20",
+      "4af-20",
+      "55e-20",
+      "19d-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$iCp+XdSrX1HnSB+TYlWfPA==$xkko1uQ5eP5eYhly4gFtjzicY/+j2/nX9GOjV7KRGME="
   },
   {
@@ -18183,6 +18328,7 @@
     "avatar": "https://robohash.org/possimusipsamdeleniti.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$mwKAYLgy62fdM9ANdu1LBg==$INEZqdYmUgBsz059w0W7+Tnzgr7e1JGC/12dDPe33SA="
   },
   {
@@ -18199,6 +18345,9 @@
     "avatar": "https://robohash.org/aliasconsequaturdebitis.png?size=50x50&set=set1",
     "department": "Outdoor Adventure Education",
     "course_code": "OUT001",
+    "module_codes": [
+      "0eb-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$/8uH8yXs058jkwES4eMpPw==$h1kMrpjxBFPP2cH8AJ8AQm3pd0V0F2S6sJtl+NTcue4="
   },
   {
@@ -18215,6 +18364,10 @@
     "avatar": "https://robohash.org/fugaquiaat.png?size=50x50&set=set1",
     "department": "Engineering",
     "course_code": "MECH001",
+    "module_codes": [
+      "45b-20",
+      "7c5-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$PZAKXkJ/qVafA+kUDsfkuQ==$xV5+3jBGHRGlav/fONbjOO73kQInkLUCM/rl4+wjpmM="
   },
   {
@@ -18231,6 +18384,12 @@
     "avatar": "https://robohash.org/liberofugiatpossimus.png?size=50x50&set=set1",
     "department": "Law",
     "course_code": "LAW001",
+    "module_codes": [
+      "58a-20",
+      "fec-20",
+      "dad-20",
+      "5bb-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$wq+1yW0eMPK/+std/C7pMg==$SVR1r8kQbxZPI9xK0JR7UOOD4FyhQHL+sHzHlAJ2FtA="
   },
   {
@@ -18247,6 +18406,9 @@
     "avatar": "https://robohash.org/voluptateminaccusantium.png?size=50x50&set=set1",
     "department": "Social Work",
     "course_code": "SW001",
+    "module_codes": [
+      "dc0-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$17wmt0UXTLFYeNWIfjR6PQ==$uI2TWrpV/njgeAPfiqYSwzthvSpigJ9vw5R45+YEoyg="
   },
   {
@@ -18263,6 +18425,9 @@
     "avatar": "https://robohash.org/undedignissimosquam.png?size=50x50&set=set1",
     "department": "Engineering Computing and Design",
     "course_code": "CYB001",
+    "module_codes": [
+      "160-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$f3g0+J39mq3/jAwV0ZBFVQ==$mkbrOwFr+7DqabUfnMBosQ0jGPnktcyiBGj/eDBX3wU="
   },
   {
@@ -18279,6 +18444,11 @@
     "avatar": "https://robohash.org/quovoluptatemcum.png?size=50x50&set=set1",
     "department": "School of Music",
     "course_code": "MUS001",
+    "module_codes": [
+      "254-20",
+      "642-20",
+      "001-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$RYJw5kNhSOPBfob+sFTniQ==$cWodFgVci9zDhOcunWSmSMMitv0XOJdbS/VLU29u3Yo="
   },
   {
@@ -18295,6 +18465,11 @@
     "avatar": "https://robohash.org/eligendiillumcorrupti.png?size=50x50&set=set1",
     "department": "Humanities",
     "course_code": "HIS001",
+    "module_codes": [
+      "df3-20",
+      "f92-20",
+      "49e-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$i+Uq6wBdiia9QUisRJfc/Q==$WkN1xTmYGrvTEzmd3U5NeGn4lVVf6XdY3RC1mNwCypA="
   },
   {
@@ -18311,6 +18486,7 @@
     "avatar": "https://robohash.org/hicquasvoluptas.png?size=50x50&set=set1",
     "department": "Nursing",
     "course_code": "NUR001",
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$MMLepKeUWdBdACNgcN9q1w==$MTucF6qduxf6w3ZkxbebgKxuKhOJ+wyQ2R+87s5akhk="
   },
   {
@@ -18327,6 +18503,12 @@
     "avatar": "https://robohash.org/maximequiodit.png?size=50x50&set=set1",
     "department": "Creative",
     "course_code": "CRE001",
+    "module_codes": [
+      "cdd-20",
+      "f76-20",
+      "64e-20",
+      "b78-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$o2ljGXbo3NPOeMEGP73kvw==$7LABqo4QUk1YrDltXjvhXmVruN06ose2qmCY95QUbM0="
   },
   {
@@ -18343,6 +18525,9 @@
     "avatar": "https://robohash.org/asperioresdoloribusaccusantium.png?size=50x50&set=set1",
     "department": "Engineering Computing and Design",
     "course_code": "CS001",
+    "module_codes": [
+      "407-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$lZeTasCo43Q1VOS/kwjwgw==$oKOwgcl2opJ/BqerrZwL3h8G58m0vHr/rsxv6pYX0m8="
   },
   {
@@ -18359,6 +18544,7 @@
     "avatar": "https://robohash.org/ducimusestaspernatur.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$LeedCTpvEwa2OaorKGL9oQ==$g8EVF3ZDi/pky4nqmQO9fayj6c2q1sAoUp143D2Kjp4="
   },
   {
@@ -18375,6 +18561,12 @@
     "avatar": "https://robohash.org/omnisoptioperferendis.png?size=50x50&set=set1",
     "department": "Law",
     "course_code": "LAW001",
+    "module_codes": [
+      "58a-20",
+      "fec-20",
+      "dad-20",
+      "5bb-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$5FyEKfMMXtQsd/yTf1Tdxg==$2Wb+2XLA1nrOwirVEac5d2uPd5ZnP2N89SoClcVqnOE="
   },
   {
@@ -18391,6 +18583,9 @@
     "avatar": "https://robohash.org/undeexcepturiet.png?size=50x50&set=set1",
     "department": "Fine Art",
     "course_code": "ART001",
+    "module_codes": [
+      "435-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$cZPRaVumQclWdkqDaR/rbQ==$oVevK993QM4X2IXPE0Q50J8igeBwmnHSNd9WMlcUwco="
   },
   {
@@ -18407,6 +18602,12 @@
     "avatar": "https://robohash.org/nullalaborumsint.png?size=50x50&set=set1",
     "department": "Physiotherapy",
     "course_code": "PHY001",
+    "module_codes": [
+      "e27-20",
+      "674-20",
+      "d38-20",
+      "522-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$uYs79bC/d3hcha4jCT5Wvg==$jrdMDmuWTCoDKse6mUdsiNfhYBV7bS9x2Kc7+oMckbs="
   },
   {
@@ -18423,6 +18624,12 @@
     "avatar": "https://robohash.org/estsedaut.png?size=50x50&set=set1",
     "department": "Fine Art",
     "course_code": "ART001",
+    "module_codes": [
+      "0f7-20",
+      "b9f-20",
+      "f14-20",
+      "435-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$yKnbWlrkNDX1oY+XWgTbkA==$d2HJusJ9z3jk24O9fkfSMjVhhmtMyCN8MmlyWfJEfkg="
   },
   {
@@ -18439,6 +18646,12 @@
     "avatar": "https://robohash.org/delenitifacereodio.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "51c-20",
+      "de3-20",
+      "0da-20",
+      "814-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$40YEAckThf+p+aVAGh8czA==$R6NnnFfWUBSi3XpO8dhit/fZxH29C1SrNLOgoccz95k="
   },
   {
@@ -18455,6 +18668,13 @@
     "avatar": "https://robohash.org/ullamveniamquis.png?size=50x50&set=set1",
     "department": "Engineering Computing and Design",
     "course_code": "CYB001",
+    "module_codes": [
+      "bdc-20",
+      "283-20",
+      "df1-20",
+      "9e4-20",
+      "160-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$DYzfIeu8K96p+kGDK9rlng==$eDk/f9x+S9dgYIDI4tGEgfUtJU8jLL+/h7wImZMHORA="
   },
   {
@@ -18471,6 +18691,12 @@
     "avatar": "https://robohash.org/ipsamdolorumdeserunt.png?size=50x50&set=set1",
     "department": "Dance",
     "course_code": "DAN001",
+    "module_codes": [
+      "6ac-20",
+      "d32-20",
+      "bde-20",
+      "a5f-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$TIFjhCapar3iQMbbE+w4oA==$u1BurI30G7g55sg/JCaF6De4tJvumeKbrAJ6asL2+B0="
   },
   {
@@ -18487,6 +18713,12 @@
     "avatar": "https://robohash.org/etsedcumque.png?size=50x50&set=set1",
     "department": "Engineering",
     "course_code": "MECH001",
+    "module_codes": [
+      "3e5-20",
+      "2eb-20",
+      "45b-20",
+      "7c5-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$tyQfwIEjodVPCUjgEJHWtw==$e642IRSgqzC5sV2jeMFIFP8aKeciPb7VE4Gx12lkOr0="
   },
   {
@@ -18503,6 +18735,11 @@
     "avatar": "https://robohash.org/excepturiautiusto.png?size=50x50&set=set1",
     "department": "Engineering",
     "course_code": "MECH001",
+    "module_codes": [
+      "3e5-20",
+      "2eb-20",
+      "45b-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$8oY885cEMOdobCjxxbTe4Q==$fQ+xKDdbs9dw+tFqljnkQgPpc/lH0+gqOekTyUhwiYc="
   },
   {
@@ -18519,6 +18756,12 @@
     "avatar": "https://robohash.org/ametexexplicabo.png?size=50x50&set=set1",
     "department": "Engineering",
     "course_code": "MECH001",
+    "module_codes": [
+      "7c5-20",
+      "3e5-20",
+      "2eb-20",
+      "45b-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$YejOMi95YSjhFrNZdXl1hA==$7Aj4+VHXTL6m2pa92rOui2pbu2xdpFFFmOeXKD0lu0M="
   },
   {
@@ -18535,6 +18778,7 @@
     "avatar": "https://robohash.org/autemlaborumin.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$UNccwY7+F0HfQ3ofedf62w==$994hPHLXV5oozAy6rK7kDw7rurUvafhMqcxsBD2p8zk="
   },
   {
@@ -18551,6 +18795,10 @@
     "avatar": "https://robohash.org/hicetvelit.png?size=50x50&set=set1",
     "department": "Engineering Computing and Design",
     "course_code": "CS001",
+    "module_codes": [
+      "9e4-20",
+      "d16-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$Pgw8yvv55GYVII8J752XLQ==$opNfm0dtLrMOCCp/MhIPhIIIDbRqWrUxGd+58GOBQvM="
   },
   {
@@ -18567,6 +18815,12 @@
     "avatar": "https://robohash.org/debitisducimusenim.png?size=50x50&set=set1",
     "department": "Outdoor Adventure Education",
     "course_code": "OUT001",
+    "module_codes": [
+      "4af-20",
+      "55e-20",
+      "19d-20",
+      "0eb-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$SKHaan7FjhISN4CGbaTXIg==$+UNub9xBvOqdC0orDgi2hOzYl/egUAAQgT324xUhT5M="
   },
   {
@@ -18583,6 +18837,12 @@
     "avatar": "https://robohash.org/veroexpeditasit.png?size=50x50&set=set1",
     "department": "Social Work",
     "course_code": "SW001",
+    "module_codes": [
+      "523-20",
+      "044-20",
+      "d4b-20",
+      "dc0-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$+pVISOIksiuLsHKWguKB2Q==$aCSCrTMS8Vp3Jz8XtUwr/xy+eUdVXfjOO+mlUV0uc74="
   },
   {
@@ -18599,6 +18859,11 @@
     "avatar": "https://robohash.org/quiofficiavoluptatem.png?size=50x50&set=set1",
     "department": "Engineering",
     "course_code": "MECH001",
+    "module_codes": [
+      "7c5-20",
+      "3e5-20",
+      "2eb-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$et2VT2WKE9stSjBfzxLyZQ==$WAVfgmCQmFNXxOwGHitlcmU85ob/H9DrbqO6rozapnM="
   },
   {
@@ -18615,6 +18880,9 @@
     "avatar": "https://robohash.org/verosapienteaccusamus.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "51c-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$8FuNipvySm2RyDn6yh0nTg==$9fd15Ca6mwRP+v0866JpteBSmEoy+cEUGK0WsAX/GfE="
   },
   {
@@ -18631,6 +18899,7 @@
     "avatar": "https://robohash.org/sintaniminulla.png?size=50x50&set=set1",
     "department": "",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$7zZHCpxsMvwNCvFeSskAow==$F+pHD9ybp49YW/6/EttUMjQ6x1gpPQLFqnjPM8D7SlU="
   },
   {
@@ -18647,6 +18916,7 @@
     "avatar": "https://robohash.org/etnesciuntdolorem.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$9HNrjuUPLz44/LFUWvmIbA==$elp8obgwjqDY3s8KxMRRW7LVuIlmRP76USDEZUT9hHs="
   },
   {
@@ -18663,6 +18933,7 @@
     "avatar": "https://robohash.org/debitisipsumvoluptatem.png?size=50x50&set=set1",
     "department": "Nursing",
     "course_code": "NUR001",
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$7wbTefamJ3c2ckrJrD2wVg==$812T/J7fhKaBXK5J68dDfWWNowq7B6z2jJQOgFpkq/I="
   },
   {
@@ -18679,6 +18950,9 @@
     "avatar": "https://robohash.org/quibusdamsednihil.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "de3-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$Se01xXTjEiW3p4kaOguVCQ==$PnUMuzqzoiwGcAwdnnMTZduzbMSZEVd1sw2Vk329Is0="
   },
   {
@@ -18695,6 +18969,7 @@
     "avatar": "https://robohash.org/consequaturesttemporibus.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$3K2x4PFaThgtUpqM5dj8Uw==$NhPku9tPF2DMxQeLTDgdMuxS+5UQ5kT4hOS1Ka9IfFk="
   },
   {
@@ -18711,6 +18986,12 @@
     "avatar": "https://robohash.org/nequevoluptatemtemporibus.png?size=50x50&set=set1",
     "department": "School of Music",
     "course_code": "MUS001",
+    "module_codes": [
+      "744-20",
+      "254-20",
+      "642-20",
+      "001-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$A3JCCfJEPj8Jxjkfx7GiIA==$qpcs/0wPsCKudz92Bm9xvHO4Y68F16r4DmCgiCx4yzg="
   },
   {
@@ -18727,6 +19008,12 @@
     "avatar": "https://robohash.org/iuremaioresest.png?size=50x50&set=set1",
     "department": "Fine Art",
     "course_code": "ART001",
+    "module_codes": [
+      "0f7-20",
+      "b9f-20",
+      "f14-20",
+      "435-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$+McwFjfHXZIjZWzJuuTC7w==$X+UNrXR6YHI+E6vHwJSHeuKNXALxaFCB3Yk8+RJxdKQ="
   },
   {
@@ -18743,6 +19030,7 @@
     "avatar": "https://robohash.org/distinctionemoqui.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$8qZ6ZDGgwoyaQ1JpSOvuLg==$7ejhg1MvhqKgs2eo7OQyZnPhq+SAXar48H/6z2QGD1o="
   },
   {
@@ -18759,6 +19047,12 @@
     "avatar": "https://robohash.org/aliquamconsequaturmollitia.png?size=50x50&set=set1",
     "department": "Creative",
     "course_code": "CRE001",
+    "module_codes": [
+      "cdd-20",
+      "f76-20",
+      "64e-20",
+      "b78-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$JyFn/mfXDHVDlNNRSzDR/w==$Yk7rX+/U61geRfEAvtpIPRhMMDSU88cZdwJIm8XGDAs="
   },
   {
@@ -18775,6 +19069,7 @@
     "avatar": "https://robohash.org/nisinamdeleniti.png?size=50x50&set=set1",
     "department": "Nursing",
     "course_code": "NUR001",
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$Xk6x4WLpYngRZxrtJX/EMw==$oLhYL5BlwRDAeaYTqgeORMvEogy+3juUD0ftRf6JT+0="
   },
   {
@@ -18791,6 +19086,10 @@
     "avatar": "https://robohash.org/autetdeleniti.png?size=50x50&set=set1",
     "department": "Outdoor Adventure Education",
     "course_code": "OUT001",
+    "module_codes": [
+      "4af-20",
+      "55e-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$CAzzV5uRoMvb4YeXATR7qQ==$s41b+v84h34RM0kbKpVT6QQ6d3rfDcU7Gym776D4HRE="
   },
   {
@@ -18807,6 +19106,12 @@
     "avatar": "https://robohash.org/etsuscipitquis.png?size=50x50&set=set1",
     "department": "Dance",
     "course_code": "DAN001",
+    "module_codes": [
+      "6ac-20",
+      "d32-20",
+      "bde-20",
+      "a5f-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$A7JozPXBoOeWs5goErM7Xw==$rovOx7M8EkoxHe0bBQHM2SbUDi95/HoREh9EWmLOMWc="
   },
   {
@@ -18823,6 +19128,7 @@
     "avatar": "https://robohash.org/voluptatumnecessitatibusaut.png?size=50x50&set=set1",
     "department": "",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$8hWNx1qTEVyPN3BZgpZViA==$56gSBA0IBRT6Jc4sngYzuxAYVF845PkaFGX3lBvphB4="
   },
   {
@@ -18839,6 +19145,7 @@
     "avatar": "https://robohash.org/sequietaut.png?size=50x50&set=set1",
     "department": "Nursing",
     "course_code": "NUR001",
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$WXxEuGvCYTIAwesRbaQSXw==$7ubzrfzxPZ5z7XL9w2oSc63iUJeJF3TzNiRfnaiFwM4="
   },
   {
@@ -18855,6 +19162,7 @@
     "avatar": "https://robohash.org/atquisducimus.png?size=50x50&set=set1",
     "department": "Nursing",
     "course_code": "NUR001",
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$AMEzSEWBae8iHS0WHDz7kQ==$VX2bja7KfgOHOoXKs2idvbfvOlu9Z6K/AUF3KsmLC3A="
   },
   {
@@ -18871,6 +19179,7 @@
     "avatar": "https://robohash.org/quiomnisquia.png?size=50x50&set=set1",
     "department": "",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$xnVtU++X1xHtkpJE3+w20Q==$RA8n314ygFqekw7vV8OeYCTVsJvuGZaa751i7OSSG0Y="
   },
   {
@@ -18887,6 +19196,12 @@
     "avatar": "https://robohash.org/excepturiquoconsequatur.png?size=50x50&set=set1",
     "department": "Humanities",
     "course_code": "HIS001",
+    "module_codes": [
+      "384-20",
+      "df3-20",
+      "f92-20",
+      "49e-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$7gW6CXEAQgsrNiBVGDA/dw==$jMPMcuVTx+AVFK08GIQFx33kFAseQLRTLagyZqmdpRM="
   },
   {
@@ -18903,6 +19218,13 @@
     "avatar": "https://robohash.org/sitetaliquam.png?size=50x50&set=set1",
     "department": "Engineering Computing and Design",
     "course_code": "CYB001",
+    "module_codes": [
+      "bdc-20",
+      "283-20",
+      "df1-20",
+      "9e4-20",
+      "160-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$WrwSPRVfmfMUgrsxR7g4vA==$u1CAvfSXR+bD6U5en9TKxTV6PhcMOHGX2TzR6TxQwNI="
   },
   {
@@ -18919,6 +19241,12 @@
     "avatar": "https://robohash.org/quiporrolibero.png?size=50x50&set=set1",
     "department": "Social Work",
     "course_code": "SW001",
+    "module_codes": [
+      "523-20",
+      "044-20",
+      "d4b-20",
+      "dc0-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$2OZ7MBJ74lULw8wXV/grwg==$zuHbt7EZy9TEIkN6kHZKiUFp5EezoHezs9zknFlCaeU="
   },
   {
@@ -18935,6 +19263,10 @@
     "avatar": "https://robohash.org/velitsuscipitharum.png?size=50x50&set=set1",
     "department": "Engineering",
     "course_code": "MECH001",
+    "module_codes": [
+      "45b-20",
+      "7c5-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$rf55EMjbOFP0oyoWaNId3g==$PFKuqlgt633Sb97TYQJxr1EoA/gw2U489HoDJRVBGyA="
   },
   {
@@ -18951,6 +19283,7 @@
     "avatar": "https://robohash.org/explicaborepellendusdoloribus.png?size=50x50&set=set1",
     "department": "",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$Y/RP6l4XfEBqoGf52pnyLw==$yaW4IV764XGxMi79OwnZVGzrRAse4kyjbzrmESoa9GI="
   },
   {
@@ -18967,6 +19300,12 @@
     "avatar": "https://robohash.org/adipisciquieum.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "0da-20",
+      "814-20",
+      "51c-20",
+      "de3-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$nAXXeaEw97dSX/btgn+YSw==$aD488WLY2g68r6xV6LqTfTGpMLEPdJzur/vnJsUNSsw="
   },
   {
@@ -18983,6 +19322,12 @@
     "avatar": "https://robohash.org/ullamutdebitis.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "0da-20",
+      "814-20",
+      "51c-20",
+      "de3-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$ltwannyGE35GAe/FbonZEQ==$b95OVlfMnE5VEDo2MfZb8M/SiLCvnUPhP1P2pjaqzaE="
   },
   {
@@ -18999,6 +19344,9 @@
     "avatar": "https://robohash.org/quaeratestqui.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "0da-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$JqVGdfcxrA8w+yhnHEQx+Q==$CZUjAyAcscJIQ1pcJdawxDlg85s94rwXi9qVf9WsIGU="
   },
   {
@@ -19015,6 +19363,7 @@
     "avatar": "https://robohash.org/utquiunde.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$NIlOKY2rUVLLVItjujicsQ==$mQHbaYMsKPjrlA+srTrboQWCVxfi3InWC991Kght/TY="
   },
   {
@@ -19031,6 +19380,7 @@
     "avatar": "https://robohash.org/repudiandaequisautem.png?size=50x50&set=set1",
     "department": "",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$boT5hgOr+K7YHnSIqXO6fg==$Vcvc+6Fue7yiP5Oun86lYcUZDUSFxy8IQYieUmajJk0="
   },
   {
@@ -19047,6 +19397,7 @@
     "avatar": "https://robohash.org/autcorruptitempore.png?size=50x50&set=set1",
     "department": "",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$WPhZejkP9mKPUMlCYlFcQA==$4QUExTOOw922Ll6b2UG/MQVS2NPcjy8DlrOCBBzBIEE="
   },
   {
@@ -19063,6 +19414,11 @@
     "avatar": "https://robohash.org/optiodoloremquae.png?size=50x50&set=set1",
     "department": "School of Music",
     "course_code": "MUS001",
+    "module_codes": [
+      "744-20",
+      "254-20",
+      "642-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$ZE5e5dVkCckXk6lU/VF/rA==$CGZ7BkTr01FoC+m8aqgil3CIpv9mdOkxsULWbyCIy08="
   },
   {
@@ -19079,6 +19435,7 @@
     "avatar": "https://robohash.org/dolorumnihilanimi.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$szBoqvec4PRu3m0nJBasgA==$KDgaAuA2WQRhF9ATUazU926bvL6y3t6+6kW22YYPCXo="
   },
   {
@@ -19095,6 +19452,12 @@
     "avatar": "https://robohash.org/etquidemcupiditate.png?size=50x50&set=set1",
     "department": "Engineering",
     "course_code": "MECH001",
+    "module_codes": [
+      "3e5-20",
+      "2eb-20",
+      "45b-20",
+      "7c5-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$1eq+GUdXb/3bjarmJ0Io4A==$52e7fskh7lYhfIklZaEwiQaC0Z7WviAM85PQwUSt0bM="
   },
   {
@@ -19111,6 +19474,12 @@
     "avatar": "https://robohash.org/noniustoeos.png?size=50x50&set=set1",
     "department": "Fine Art",
     "course_code": "ART001",
+    "module_codes": [
+      "0f7-20",
+      "b9f-20",
+      "f14-20",
+      "435-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$aqHywqkMOMZ+Tdcu6XDWdQ==$xWcwqCLZwc23BMtJ6SMiJLBgZ4/PMzfm1rV9BWG6uzU="
   },
   {
@@ -19127,6 +19496,7 @@
     "avatar": "https://robohash.org/deseruntculpaasperiores.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$0YCLU6naFW8Tarl4A/UZIQ==$abxYlsKjOVq8tjR+6VNQYoYBZrezgZxFC4vMaclP5tM="
   },
   {
@@ -19143,6 +19513,12 @@
     "avatar": "https://robohash.org/minusquaealiquid.png?size=50x50&set=set1",
     "department": "Engineering",
     "course_code": "MECH001",
+    "module_codes": [
+      "3e5-20",
+      "2eb-20",
+      "45b-20",
+      "7c5-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$gNol2d/bBxK0tde/Xu1sRg==$3RBIUuGUKyVwqgdwrGXstgfpHkRnYKC0Ua3TqrjZKRQ="
   },
   {
@@ -19159,6 +19535,12 @@
     "avatar": "https://robohash.org/atqueconsequuntursunt.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "814-20",
+      "51c-20",
+      "de3-20",
+      "0da-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$jopAkqMtDsovpbM7ldccaQ==$MMmcsxrgL0/wzE9ALMwTGi/AYEpf9/rwtD+zQ6Hp24Q="
   },
   {
@@ -19175,6 +19557,10 @@
     "avatar": "https://robohash.org/ipsamreprehenderitaccusamus.png?size=50x50&set=set1",
     "department": "Social Work",
     "course_code": "SW001",
+    "module_codes": [
+      "523-20",
+      "044-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$29nbZzKWrJz8c9iIKBGVpA==$WXVdv1ofxC9f12zfq8S/vNInRdWtDUIjS/weVf2Px6c="
   },
   {
@@ -19191,6 +19577,10 @@
     "avatar": "https://robohash.org/rerumetet.png?size=50x50&set=set1",
     "department": "Humanities",
     "course_code": "HIS001",
+    "module_codes": [
+      "384-20",
+      "df3-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$1YfsPf0n5KTAEY+pCI7tlQ==$mlR9ybVuu0WUVbHk/mbLGJ4292HSbiccEUSPsJ8MWYM="
   },
   {
@@ -19207,6 +19597,7 @@
     "avatar": "https://robohash.org/aliassedsoluta.png?size=50x50&set=set1",
     "department": "",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$AXN7qUCkfpd2C9o4v2kQYw==$bVZFfrvESCoTHdQIB8ra+iKuLEkX4D+snaj7qZjzO8o="
   },
   {
@@ -19223,6 +19614,10 @@
     "avatar": "https://robohash.org/voluptatumconsecteturpraesentium.png?size=50x50&set=set1",
     "department": "Outdoor Adventure Education",
     "course_code": "OUT001",
+    "module_codes": [
+      "19d-20",
+      "0eb-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$KqXT70/0+trWUCyy3gIRUw==$EMvuQp9Hnx0WC8yShRPYfYozUGLAc+8xoHxqKZvQ6Gk="
   },
   {
@@ -19239,6 +19634,12 @@
     "avatar": "https://robohash.org/velitetadipisci.png?size=50x50&set=set1",
     "department": "Law",
     "course_code": "LAW001",
+    "module_codes": [
+      "58a-20",
+      "fec-20",
+      "dad-20",
+      "5bb-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$MyQriZb34xCdH8J6MJwPvA==$WCYMwtOlNye2NqCPoC0Tx1h+ehRr1YE9g22fCiRuvsQ="
   },
   {
@@ -19255,6 +19656,12 @@
     "avatar": "https://robohash.org/fugautsed.png?size=50x50&set=set1",
     "department": "Humanities",
     "course_code": "HIS001",
+    "module_codes": [
+      "f92-20",
+      "49e-20",
+      "384-20",
+      "df3-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$jTaxy04ynMLnbVbv+xaiVg==$lqMAvh0HtNVHhMa2RpoWeT35jOon2WlmStqzjC2fdSM="
   },
   {
@@ -19271,6 +19678,10 @@
     "avatar": "https://robohash.org/perferendisprovidentut.png?size=50x50&set=set1",
     "department": "Engineering Computing and Design",
     "course_code": "CS001",
+    "module_codes": [
+      "df1-20",
+      "6e1-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$P9JYBF27HLGUn2WIhdkxEA==$6rwemOXUwPogmjNm9+4KpEafNaNIi9UN0yPtUdrNEvo="
   },
   {
@@ -19287,6 +19698,12 @@
     "avatar": "https://robohash.org/utatrerum.png?size=50x50&set=set1",
     "department": "Dance",
     "course_code": "DAN001",
+    "module_codes": [
+      "6ac-20",
+      "d32-20",
+      "bde-20",
+      "a5f-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$ew0Rol4qk9xV7voOyB2ujA==$mvw6vKIehfKK1kcZ5Yag9o2wrmkZ2sp4C5kOctZSB30="
   },
   {
@@ -19303,6 +19720,12 @@
     "avatar": "https://robohash.org/fugasapienteodit.png?size=50x50&set=set1",
     "department": "Fine Art",
     "course_code": "ART001",
+    "module_codes": [
+      "0f7-20",
+      "b9f-20",
+      "f14-20",
+      "435-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$NEMpQGxTumwSl+KjJnqiSg==$eUcj0XTqZoksC2xKZDlE3omXneqQfWBv7h6gBzMEgiQ="
   },
   {
@@ -19319,6 +19742,12 @@
     "avatar": "https://robohash.org/magnamidlaudantium.png?size=50x50&set=set1",
     "department": "Theatre",
     "course_code": "THE001",
+    "module_codes": [
+      "057-20",
+      "245-20",
+      "3fa-20",
+      "aca-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$H5gd1hAmhFZJCu2skBvU2g==$1hguQyD3hBtLzxz9tbt1vYiMT1QHNTg5BWCmQagR4PA="
   },
   {
@@ -19335,6 +19764,11 @@
     "avatar": "https://robohash.org/assumendaquoseius.png?size=50x50&set=set1",
     "department": "School of Music",
     "course_code": "MUS001",
+    "module_codes": [
+      "001-20",
+      "744-20",
+      "254-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$PVoPpl+//JeyfYwlM6d0Ww==$Pvhtk2+4IysiQG+3yWsDoTofydMze+ob7s9L8JHReQo="
   },
   {
@@ -19351,6 +19785,12 @@
     "avatar": "https://robohash.org/officiamolestiaedolorem.png?size=50x50&set=set1",
     "department": "Fine Art",
     "course_code": "ART001",
+    "module_codes": [
+      "0f7-20",
+      "b9f-20",
+      "f14-20",
+      "435-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$sWJd+kEGGbFd3XE751ijTw==$Lt9GysdhT6+EurJuiBAkmwjxwEeatE917IvKtRvqUv8="
   },
   {
@@ -19367,6 +19807,12 @@
     "avatar": "https://robohash.org/veritatisestnemo.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "814-20",
+      "51c-20",
+      "de3-20",
+      "0da-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$5cVcTEd/RnmIJDn4BMD4ZQ==$qUkicpUTNcdNZLYHotzeJsO/EElndwkCVAAdkHsU2Qs="
   },
   {
@@ -19383,6 +19829,12 @@
     "avatar": "https://robohash.org/quiaplaceataliquam.png?size=50x50&set=set1",
     "department": "Dance",
     "course_code": "DAN001",
+    "module_codes": [
+      "6ac-20",
+      "d32-20",
+      "bde-20",
+      "a5f-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$miz5xCsM1DThIdCY5Z7Plg==$13572glHJ/QyTR1uMcoTZ9By5EwX4RsmowwDH36I3Qo="
   },
   {
@@ -19399,6 +19851,12 @@
     "avatar": "https://robohash.org/utlaboriosamaliquid.png?size=50x50&set=set1",
     "department": "School of Music",
     "course_code": "MUS001",
+    "module_codes": [
+      "642-20",
+      "001-20",
+      "744-20",
+      "254-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$0MEuoECS10FNsQiVuLoiwA==$t48IFPjX3+AmswvPEj2d58vqs4Qi4n48ohwOwJFy2S8="
   },
   {
@@ -19415,6 +19873,12 @@
     "avatar": "https://robohash.org/aliquidvoluptatemrem.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "814-20",
+      "51c-20",
+      "de3-20",
+      "0da-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$fQ8VC8GGvBogWl6UA+AjAw==$P6EJRB4QiW44qhGiZyGCMW2iGJp6WphZMWrMRoPlw00="
   },
   {
@@ -19431,6 +19895,12 @@
     "avatar": "https://robohash.org/atqueetearum.png?size=50x50&set=set1",
     "department": "Theatre",
     "course_code": "THE001",
+    "module_codes": [
+      "057-20",
+      "245-20",
+      "3fa-20",
+      "aca-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$8uDx8H63SOBliLeTpfOK7A==$7KJ36ei+cuLgtIZNQ43kSEt1TIZEYc1cRSaK3hufcF4="
   },
   {
@@ -19447,6 +19917,12 @@
     "avatar": "https://robohash.org/quiasequidolorem.png?size=50x50&set=set1",
     "department": "Creative",
     "course_code": "CRE001",
+    "module_codes": [
+      "cdd-20",
+      "f76-20",
+      "64e-20",
+      "b78-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$dK/I3KgQcaa1cFOx5d0wTQ==$W88+XwMaZkAEca1IAlPTQZZ01F5AelwVWDLcP7QOrno="
   },
   {
@@ -19463,6 +19939,7 @@
     "avatar": "https://robohash.org/repellatdeseruntid.png?size=50x50&set=set1",
     "department": "Nursing",
     "course_code": "NUR001",
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$+UrYu2+ZSfHTDp3wiO0s6Q==$IOmbdxLNgaM8XUOspPiz5dK99tHmi5xitnQWvQID3Ok="
   },
   {
@@ -19479,6 +19956,9 @@
     "avatar": "https://robohash.org/magnidignissimosquidem.png?size=50x50&set=set1",
     "department": "Creative",
     "course_code": "CRE001",
+    "module_codes": [
+      "cdd-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$pkmjaWFn3O9NIZdsOm0hWg==$5xtYumM5FF7xp6m4VYnEvSN0l7RTgid7qje4Kb3+w5g="
   },
   {
@@ -19495,6 +19975,12 @@
     "avatar": "https://robohash.org/sintteneturquidem.png?size=50x50&set=set1",
     "department": "Physiotherapy",
     "course_code": "PHY001",
+    "module_codes": [
+      "e27-20",
+      "674-20",
+      "d38-20",
+      "522-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$2o077TV+FJoHtjekYAlchg==$T5VxIC1itisf73C3aBT9j6S3uxR9x0Pt6Wj3OJMNbao="
   },
   {
@@ -19511,6 +19997,10 @@
     "avatar": "https://robohash.org/doloreperspiciatisbeatae.png?size=50x50&set=set1",
     "department": "School of Music",
     "course_code": "MUS001",
+    "module_codes": [
+      "642-20",
+      "001-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$LYBZcG6zPd6pqhrg709Ncg==$7xeGbdYz2WKQhkTUsHzw+3wCLF4rGZrxNIQL2IHp640="
   },
   {
@@ -19527,6 +20017,7 @@
     "avatar": "https://robohash.org/ipsameligendidelectus.png?size=50x50&set=set1",
     "department": "Nursing",
     "course_code": "NUR001",
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$dn35WD9rH+l2rdXCuaHWEw==$Ot+vqZ8NDqpy+5cW4AveeBuQi0YH9hLON2WvtfvzNg0="
   },
   {
@@ -19543,6 +20034,12 @@
     "avatar": "https://robohash.org/etexplicabonihil.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "814-20",
+      "51c-20",
+      "de3-20",
+      "0da-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$sCFP5Vm10O403zeT1a8zvg==$fbxULoK6Go+LS8AtJEucTvHzdNjcm1Eitjdc7ytXXZY="
   },
   {
@@ -19559,6 +20056,12 @@
     "avatar": "https://robohash.org/placeatidexcepturi.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "814-20",
+      "51c-20",
+      "de3-20",
+      "0da-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$UpbnMT3PyRKBHGCOcLDCGw==$P657FDiwjY0PDURqkH0zij6vxsz7H6Xx2GewsKkzNWE="
   },
   {
@@ -19575,6 +20078,9 @@
     "avatar": "https://robohash.org/autemexercitationemsunt.png?size=50x50&set=set1",
     "department": "School of Music",
     "course_code": "MUS001",
+    "module_codes": [
+      "744-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$EDEADciZXr91AjPNiGoefQ==$n4uWQ7m/1RQvQ1hBPRrZRlaKQ78jQ1/BEZKVwyn3kso="
   },
   {
@@ -19591,6 +20097,7 @@
     "avatar": "https://robohash.org/solutatemporasequi.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$9aigjGjfWTSyMXUKR+TEVA==$ZR/E9EzXlzrXNMBtW8mOLL+/2Fqw/6yJsHaRF9ZnhlY="
   },
   {
@@ -19607,6 +20114,10 @@
     "avatar": "https://robohash.org/ipsamutplaceat.png?size=50x50&set=set1",
     "department": "Outdoor Adventure Education",
     "course_code": "OUT001",
+    "module_codes": [
+      "4af-20",
+      "55e-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$pbAHJxLrEDHjPNuRfwXSGA==$BfxokZc7GYLPIDad8z00Ha7xYweqtP0PVWRMPr2WImM="
   },
   {
@@ -19623,6 +20134,7 @@
     "avatar": "https://robohash.org/atvitaeet.png?size=50x50&set=set1",
     "department": "Nursing",
     "course_code": "NUR001",
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$+FH9EoVyRmF8IXu4Ew6sfA==$jU66GCIXtC74Fx9kLOCE4B7X6m8EWfHBD3P00dkaAhU="
   },
   {
@@ -19639,6 +20151,13 @@
     "avatar": "https://robohash.org/doloresaperiamlabore.png?size=50x50&set=set1",
     "department": "Engineering Computing and Design",
     "course_code": "CYB001",
+    "module_codes": [
+      "bdc-20",
+      "283-20",
+      "df1-20",
+      "9e4-20",
+      "160-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$EIAZ4UHx+kjhDkUL/cZL1A==$0O2GcFoxvK9VVw+qOjeW/DqWsvRRnvlMGManLziBMjg="
   },
   {
@@ -19655,6 +20174,12 @@
     "avatar": "https://robohash.org/vitaesimiliqueet.png?size=50x50&set=set1",
     "department": "Fine Art",
     "course_code": "ART001",
+    "module_codes": [
+      "0f7-20",
+      "b9f-20",
+      "f14-20",
+      "435-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$SB4AD8UR+/Y1R9cVPsbs/g==$ysVpGRUC3lo0ztcKbB541jiuFtGd+XpOS59BFi3sEYU="
   },
   {
@@ -19671,6 +20196,12 @@
     "avatar": "https://robohash.org/debitisrerumvoluptatem.png?size=50x50&set=set1",
     "department": "Outdoor Adventure Education",
     "course_code": "OUT001",
+    "module_codes": [
+      "19d-20",
+      "0eb-20",
+      "4af-20",
+      "55e-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$So3G63zusITtR8BolP11Eg==$kgT8r532Ep9jgb2riBeOsOKA4n2Lfo7XOICtwuXZklU="
   },
   {
@@ -19687,6 +20218,12 @@
     "avatar": "https://robohash.org/auteligendiperferendis.png?size=50x50&set=set1",
     "department": "Humanities",
     "course_code": "HIS001",
+    "module_codes": [
+      "f92-20",
+      "49e-20",
+      "384-20",
+      "df3-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$0/yedhKd/CRG1hXgn/Q0/g==$Mkvm4165GpHSFUzN3uXA6Qv6jZGRFOjwIKEwwiatkI4="
   },
   {
@@ -19703,6 +20240,12 @@
     "avatar": "https://robohash.org/nonveroneque.png?size=50x50&set=set1",
     "department": "Theatre",
     "course_code": "THE001",
+    "module_codes": [
+      "057-20",
+      "245-20",
+      "3fa-20",
+      "aca-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$vbs7Kb1vIpD43FauOP6d/A==$VfjVRCgUET0qCKTE0IdFBAvE/g9kJLMUFr5Gp0O2JaM="
   },
   {
@@ -19719,6 +20262,12 @@
     "avatar": "https://robohash.org/occaecatiquasicum.png?size=50x50&set=set1",
     "department": "Creative",
     "course_code": "CRE001",
+    "module_codes": [
+      "f76-20",
+      "64e-20",
+      "b78-20",
+      "cdd-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$+iUsaBsvXVNhCYbvs8/zOg==$jdGBBIkx/96YUAVQIoFAodA7Ta8I88+FiwlF+f/6TTs="
   },
   {
@@ -19735,6 +20284,9 @@
     "avatar": "https://robohash.org/uttemporibusvoluptatum.png?size=50x50&set=set1",
     "department": "Outdoor Adventure Education",
     "course_code": "OUT001",
+    "module_codes": [
+      "19d-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$w9CrnIYYMVnpREcLpYRFTw==$PaDcVyrFhrYPJOjVWFbgdoi+I0Szoux2VcQoqP3nOMU="
   },
   {
@@ -19751,6 +20303,11 @@
     "avatar": "https://robohash.org/quoeteum.png?size=50x50&set=set1",
     "department": "Fine Art",
     "course_code": "ART001",
+    "module_codes": [
+      "0f7-20",
+      "b9f-20",
+      "f14-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$2JWE2tjTMezm0xbGOICogw==$DDCUyzicBRpBrbXUyy0LydOgAQPq6iUgL+cOVgqW20E="
   },
   {
@@ -19767,6 +20324,13 @@
     "avatar": "https://robohash.org/mollitiaporroenim.png?size=50x50&set=set1",
     "department": "Engineering Computing and Design",
     "course_code": "CS001",
+    "module_codes": [
+      "407-20",
+      "9e4-20",
+      "d16-20",
+      "df1-20",
+      "6e1-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$QPLM8tA9Gz0LtyB+aIGDeQ==$aRCgoSjih+wY6N1ERsSOj7vz0WKVejMS3OadywSLDEM="
   },
   {
@@ -19783,6 +20347,12 @@
     "avatar": "https://robohash.org/blanditiiseosconsequuntur.png?size=50x50&set=set1",
     "department": "Engineering",
     "course_code": "MECH001",
+    "module_codes": [
+      "3e5-20",
+      "2eb-20",
+      "45b-20",
+      "7c5-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$jugdvbpH5Z6FuAnM+lxHqg==$Eq9FeYDYogJKSjGdgufoAQaB3CZe3BEYDx7HzwnF8nk="
   },
   {
@@ -19799,6 +20369,12 @@
     "avatar": "https://robohash.org/quiaestut.png?size=50x50&set=set1",
     "department": "Theatre",
     "course_code": "THE001",
+    "module_codes": [
+      "057-20",
+      "245-20",
+      "3fa-20",
+      "aca-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$k1zExQOq993txuDpWbR99w==$RpPceVhMfbUDp2WSNVeVBswb46XGO6SX5ioqZ+yimbM="
   },
   {
@@ -19815,6 +20391,12 @@
     "avatar": "https://robohash.org/sitanimirepudiandae.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "814-20",
+      "51c-20",
+      "de3-20",
+      "0da-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$t8RuX3T4hQ8/JeYDnnelpw==$qFZ/CfElGfxgy5HDy8ADnGGZ2DguNk303KjxqvKprBk="
   },
   {
@@ -19831,6 +20413,12 @@
     "avatar": "https://robohash.org/reprehenderitetest.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "814-20",
+      "51c-20",
+      "de3-20",
+      "0da-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$Moo46ZWBowtY+kDK7sDskA==$r+mEzRWl+IV+9TlCRR4A6aFf36RGUi4GClLowTB87lI="
   },
   {
@@ -19847,6 +20435,9 @@
     "avatar": "https://robohash.org/doloremsuscipitdoloremque.png?size=50x50&set=set1",
     "department": "Creative",
     "course_code": "CRE001",
+    "module_codes": [
+      "f76-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$czP1Q1bYlaUCNOYNAYXJUQ==$3AsccPL6rguzG9jWDo3xz1ZHsDwpsROj5nID4NrVD1Y="
   },
   {
@@ -19863,6 +20454,9 @@
     "avatar": "https://robohash.org/oditquivitae.png?size=50x50&set=set1",
     "department": "Creative",
     "course_code": "CRE001",
+    "module_codes": [
+      "64e-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$rciZFucUNg/gMR9T+KLP3w==$r74nvvjfnv/szi50cOqI9JYENGaWHZFtF1R5at+G5tc="
   },
   {
@@ -19879,6 +20473,12 @@
     "avatar": "https://robohash.org/rerumipsamrerum.png?size=50x50&set=set1",
     "department": "Law",
     "course_code": "LAW001",
+    "module_codes": [
+      "58a-20",
+      "fec-20",
+      "dad-20",
+      "5bb-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$n+SEuXQl6Wq9Epm+PH4ndg==$9QeJSfFHgHyaldp4iZoKjmGua6GvT43BcAie3y82qz8="
   },
   {
@@ -19895,6 +20495,12 @@
     "avatar": "https://robohash.org/ipsaaliquamsuscipit.png?size=50x50&set=set1",
     "department": "School of Music",
     "course_code": "MUS001",
+    "module_codes": [
+      "254-20",
+      "642-20",
+      "001-20",
+      "744-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$Oreuzd1ZoFKGXpkiQaS+qQ==$D/ghM/LlC8LAzg4mN6RB+WHzsE27vW2HfLnfwnlIrt4="
   },
   {
@@ -19911,6 +20517,12 @@
     "avatar": "https://robohash.org/remquiet.png?size=50x50&set=set1",
     "department": "School of Music",
     "course_code": "MUS001",
+    "module_codes": [
+      "254-20",
+      "642-20",
+      "001-20",
+      "744-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$jNuucYJcYK0hf9E7KlBmYQ==$pf88+k+pN4nvDbBLERqXUp58ypnbYYqppv3QTyyswNk="
   },
   {
@@ -19927,6 +20539,11 @@
     "avatar": "https://robohash.org/velitrerumaspernatur.png?size=50x50&set=set1",
     "department": "Humanities",
     "course_code": "HIS001",
+    "module_codes": [
+      "f92-20",
+      "49e-20",
+      "384-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$wgwqOmYuE5Sn0le143xS4A==$UNvmNHjAW++EEeKLuDo+K1Wtoa4l2K5W/wgZ95uvYeE="
   },
   {
@@ -19943,6 +20560,10 @@
     "avatar": "https://robohash.org/aperiamaliquidnihil.png?size=50x50&set=set1",
     "department": "Childhood",
     "course_code": "CHD001",
+    "module_codes": [
+      "814-20",
+      "51c-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$i397MLYDuP6jRcOkeGXgaQ==$2Q0MK/YPeo2vD7apXnS1A7z0g1vZf8SsReQNVPyudd0="
   },
   {
@@ -19959,6 +20580,12 @@
     "avatar": "https://robohash.org/eosautdolor.png?size=50x50&set=set1",
     "department": "Outdoor Adventure Education",
     "course_code": "OUT001",
+    "module_codes": [
+      "0eb-20",
+      "4af-20",
+      "55e-20",
+      "19d-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$huEhNAWkrz9WNCZNEfHiZw==$irKnQZuUmSm1NEfLsdRQADoiit+iWOliz6SCpN5i2+o="
   },
   {
@@ -19975,6 +20602,7 @@
     "avatar": "https://robohash.org/etetcommodi.png?size=50x50&set=set1",
     "department": "Business School",
     "course_code": null,
+    "module_codes": [],
     "password_hash": "PBKDF2WithHmacSHA256$600000$lPq1w9ktKhBP6y+uDT0zqQ==$VbNpdf3t+DT6m+Qu3Fv/v7l6nYnzd29gytq10pKUKpQ="
   },
   {
@@ -19991,6 +20619,12 @@
     "avatar": "https://robohash.org/dictaeaexcepturi.png?size=50x50&set=set1",
     "department": "Social Work",
     "course_code": "SW001",
+    "module_codes": [
+      "d4b-20",
+      "dc0-20",
+      "523-20",
+      "044-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$ukFUQLuiVvCzbK23akt1MA==$jI8IqAVHXZb/VT+ti7lv6CiPePqc+bhMA24LG3+bZXs="
   },
   {
@@ -20007,6 +20641,11 @@
     "avatar": "https://robohash.org/quodeterror.png?size=50x50&set=set1",
     "department": "School of Music",
     "course_code": "MUS001",
+    "module_codes": [
+      "254-20",
+      "642-20",
+      "001-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$wOK8vxk+sxkvQolxB2SfEA==$ipE7aPDsSBRVjdgi6HIMjMRUm5DlUWit0ZinHR29TlY="
   },
   {
@@ -20023,6 +20662,12 @@
     "avatar": "https://robohash.org/sedfugitvoluptatem.png?size=50x50&set=set1",
     "department": "Dance",
     "course_code": "DAN001",
+    "module_codes": [
+      "6ac-20",
+      "d32-20",
+      "bde-20",
+      "a5f-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$rDqkN2rDu2/B4s2dFm4IsQ==$+JUm+tVsWPCedcQLtXtkXLa7uxA6jY7CRdxoSbpYqcI="
   },
   {
@@ -20039,6 +20684,9 @@
     "avatar": "https://robohash.org/velitvelnisi.png?size=50x50&set=set1",
     "department": "Creative",
     "course_code": "CRE001",
+    "module_codes": [
+      "b78-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$4LPYRUQ9lEoTF0XcFkqWuw==$9XoODYs6l08bECMQw43zHTZ8vxdhQGssxmUUR6SoXAA="
   },
   {
@@ -20055,6 +20703,12 @@
     "avatar": "https://robohash.org/ipsumplaceatexercitationem.png?size=50x50&set=set1",
     "department": "Law",
     "course_code": "LAW001",
+    "module_codes": [
+      "58a-20",
+      "fec-20",
+      "dad-20",
+      "5bb-20"
+    ],
     "password_hash": "PBKDF2WithHmacSHA256$600000$JhsLznZflFtcR0C+C3lSLA==$/tIdTcM4PxgDJWY46k4W0/rie/SERd289hYPumiOfDo="
   },
   {
@@ -20078,5 +20732,19 @@
     "department": "Administration",
     "course_code": null,
     "password_hash": "PBKDF2WithHmacSHA256$600000$k5GF4p0ldXAz5F7lckfpxQ==$0yf9NvH90YdO0jXMQJ9GIUIBC5zbrTKPPLkNhmQyhhg="
+  },
+  {
+    "weekly_hours": 5,
+    "max_modules": 5,
+    "course_code": "DAN001",
+    "module_codes": [],
+    "id": 1153,
+    "first_name": "abb",
+    "password_hash": "PBKDF2WithHmacSHA256$600000$loiolNZ2q79WrLUpfW9oQA==$hu8KBmothMjBlKwA1+STCNmJkd/o9fGuWuxMZl5V8lA=",
+    "last_name": "abb",
+    "email": "abb@gmail.com",
+    "department": "Engineering Computing and Design",
+    "role": "STAFF",
+    "active": "ACTIVE"
   }
 ]
