@@ -104,7 +104,7 @@ public class ModulesPanel extends JPanel {
             if (user instanceof Student) {
                 Student student = (Student) user;
                 if (module.getCode().equals(student.getCourseCode())) {
-                    studentsOnModule.add(student);
+                    student.isEnrolledOnModule(module.getCode());
                 }
             }
         }
@@ -133,7 +133,7 @@ public class ModulesPanel extends JPanel {
             if (user instanceof Staff) {
                 Staff staff = (Staff) user;
                 if (module.getCode().equals(staff.getCourseCode())) {
-                    staffOnModule.add(staff);
+                    staff.isAssignedToModule(module.getCode());
                 }
             }
         }

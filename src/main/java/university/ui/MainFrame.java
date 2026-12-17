@@ -1,5 +1,6 @@
 package main.java.university.ui;
 
+import main.java.university.data.ImportJson;
 import main.java.university.model.Course;
 import main.java.university.model.Department;
 import main.java.university.model.Module;
@@ -11,6 +12,8 @@ import main.java.university.service.AuthenticationService;
 
 import javax.swing.*;
 import java.awt.*;
+import java.io.IOException;
+import java.io.UncheckedIOException;
 import java.util.ArrayList;
 
 public class MainFrame extends JFrame {
@@ -215,6 +218,14 @@ public class MainFrame extends JFrame {
             if (!courseExists) {
                 throw new IllegalArgumentException("That course code does not exist.");
             }
+        }
+
+        // Save to users.json before updating the shared list in memory.
+        try {
+            ImportJson.appendUser(newUser);
+        } catch (IOException e) {
+            throw new UncheckedIOException(
+                    "Unable to save the user to users.json. Check the file location and write permissions.", e);
         }
 
         users.add(newUser);

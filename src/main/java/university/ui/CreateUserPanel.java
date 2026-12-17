@@ -15,6 +15,7 @@ import main.java.university.security.PasswordUtils;
 import javax.swing.*;
 import java.awt.*;
 import java.security.GeneralSecurityException;
+import java.io.UncheckedIOException;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Comparator;
@@ -369,7 +370,7 @@ public class CreateUserPanel extends JPanel {
                 );
             };
 
-            // MainFrame checks permission and adds the completed user.
+            // MainFrame checks permission, saves to JSON and adds the completed user.
             onCreateUser.accept(newUser);
 
         } catch (NumberFormatException e) {
@@ -381,6 +382,11 @@ public class CreateUserPanel extends JPanel {
         } catch (IllegalArgumentException | SecurityException e) {
 
             messageLabel.setText(e.getMessage());
+
+        } catch (UncheckedIOException e) {
+
+            messageLabel.setText(e.getMessage());
+            e.printStackTrace();
 
         } catch (GeneralSecurityException e) {
 

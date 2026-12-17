@@ -1,8 +1,11 @@
 package main.java.university.data;
 
 import com.google.gson.Gson;
+import com.google.gson.GsonBuilder;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonElement;
+import com.google.gson.JsonObject;
+import com.google.gson.JsonParseException;
 import com.google.gson.JsonParser;
 
 import main.java.university.model.*;
@@ -10,12 +13,15 @@ import main.java.university.model.Globals.Role;
 import main.java.university.model.Module;
 
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.AtomicMoveNotSupportedException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.nio.file.StandardCopyOption;
 import java.util.ArrayList;
 
 /**
- * Imports university users, courses, modules and departments from JSON files.
+ * Imports university records and saves newly created users to JSON.
  *
  * <p>Each file must contain a JSON array. Relative file paths are resolved
  * against the application's current working directory.</p>
@@ -25,7 +31,11 @@ public class ImportJson {
     /**
      * Shared Gson instance used to convert JSON records into Java objects.
      */
-    private static final Gson GSON = new Gson();
+    private static final Gson GSON = new GsonBuilder().setPrettyPrinting()
+            .serializeNulls().disableHtmlEscaping().create();
+
+    /** Shared by loading and saving so both operations use the same users file. */
+    private static final Path USERS_FILE = Path.of("src/resources/data/users.json");
 
     /**
      * Reads a JSON file and returns its top-level array.
@@ -66,7 +76,7 @@ public class ImportJson {
      */
     public static ArrayList<User> loadUsers() throws IOException {
 
-        JsonArray jsonUsers = readJsonArray("src/resources/data/users.json");
+        JsonArray jsonUsers = readJsonArray(USERS_FILE.toString());
         ArrayList<User> users = new ArrayList<>();
 
         for (JsonElement element : jsonUsers) {
@@ -88,6 +98,80 @@ public class ImportJson {
         }
 
         return users;
+    }
+
+    /**
+     * Appends a new account while preserving the existing JSON records and fields.
+     *
+     * <p>A temporary file is written before replacing the original. This method
+     * does not change the application's in-memory user collection.</p>
+     *
+     * @param newUser the fully constructed account, containing a password hash
+     * @throws IOException if the existing file cannot be read safely or saving fails
+     * @throws IllegalArgumentException if the account is missing or its ID/email
+     *         already exists in the file
+     */
+    public static synchronized void appendUser(User newUser) throws IOException {
+        if (newUser == null || newUser.getEmail() == null || newUser.getEmail().isBlank()) {
+            throw new IllegalArgumentException("A user with an email address is required.");
+        }
+
+        Path target = USERS_FILE.toAbsolutePath().normalize();
+        JsonArray records;
+        try {
+            records = readJsonArray(target.toString());
+        } catch (JsonParseException | IllegalStateException e) {
+            throw new IOException("users.json must contain a readable JSON array.", e);
+        }
+
+        // Check the current file too, in case it changed after the application loaded.
+        for (JsonElement element : records) {
+            int existingId;
+            String existingEmail;
+            try {
+                JsonObject record = element.getAsJsonObject();
+                existingId = record.get("id").getAsInt();
+                existingEmail = record.get("email").getAsString();
+            } catch (IllegalArgumentException | IllegalStateException
+                     | UnsupportedOperationException | NullPointerException e) {
+                throw new IOException("users.json contains a record with an invalid ID or email.", e);
+            }
+            if (existingId == newUser.getId()) {
+                throw new IllegalArgumentException(
+                        "That ID already exists in users.json. Restart the application and try again.");
+            }
+            if (newUser.getEmail().equalsIgnoreCase(existingEmail)) {
+                throw new IllegalArgumentException("An account already uses that email address.");
+            }
+        }
+
+        // Serialize only the new object; old records may contain additional fields.
+        try {
+            records.add(GSON.toJsonTree(newUser, newUser.getClass()));
+        } catch (JsonParseException e) {
+            throw new IOException("The new account could not be converted to JSON.", e);
+        }
+        writeUserRecords(target, records);
+    }
+
+    /** Writes UTF-8 JSON through a temporary file beside the destination. */
+    private static void writeUserRecords(Path target, JsonArray records) throws IOException {
+        String json = GSON.toJson(records) + System.lineSeparator();
+        Path temporary = Files.createTempFile(target.getParent(), "users-", ".tmp");
+        try {
+            Files.writeString(temporary, json, StandardCharsets.UTF_8);
+            try {
+                Files.move(temporary, target, StandardCopyOption.ATOMIC_MOVE, StandardCopyOption.REPLACE_EXISTING);
+            } catch (AtomicMoveNotSupportedException e) {
+                Files.move(temporary, target, StandardCopyOption.REPLACE_EXISTING);
+            }
+        } finally {
+            try {
+                Files.deleteIfExists(temporary);
+            } catch (IOException | SecurityException ignored) {
+                // Cleanup must not hide the original error or undo a successful save.
+            }
+        }
     }
 
     /**

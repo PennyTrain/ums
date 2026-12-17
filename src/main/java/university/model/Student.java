@@ -4,12 +4,16 @@ import com.google.gson.annotations.SerializedName;
 import main.java.university.model.Globals.Role;
 import main.java.university.model.Globals.ActiveStatus;
 
+import java.util.ArrayList;
+
 public class Student extends User {
 
     private String type, gender;
 
     @SerializedName("course_code")
     private String courseCode;
+    @SerializedName("module_codes")
+    private ArrayList<String> moduleCodes = new ArrayList<>();
 
     public Student(int id, String firstName, String lastName,
                    String email, String department, String password,
@@ -32,6 +36,16 @@ public class Student extends User {
     }
 
     public String getCourseCode() { return courseCode; }
+    /**
+     * Checks whether this student is enrolled on the specified module.
+     *
+     * @param moduleCode the module code to check
+     * @return true if the module code is present in the student's assignments
+     */
+    public boolean isEnrolledOnModule(String moduleCode) {
+        return moduleCode != null && moduleCodes != null && moduleCodes.contains(moduleCode);
+    }
+
     @Override
     public String toString() {
         return super.toString()
